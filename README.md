@@ -62,7 +62,11 @@ $$
 
 Every path from the origin to negative energy crosses the circle $u^2+v^2=2$, where $f$ is at least one. The diagonal reaches one at $(1,1)$ and then descends. For the seven phases, the proof bounds the energy in the other directions and continues the path to synchrony below the starting energy after the initial descent. The result concerns the weighted branch in [O’Keeffe’s construction](https://arxiv.org/abs/2610.21271v2).
 
-## Related geometry
+## How skewness selects the four passes
+
+In the unsplit square, the four changes in successive angular differences sum to zero. For small rigid rotations, negative skewness of these four changes lowers the energy. Splitting the square adds a restoring cost.
+
+In the rescaled model, the least expensive way across the sphere $u^2+v^2+w^2=3$ maximizes negative skewness. One difference is −3 and the other three are +1. Any of the four differences can be the exceptional one. In the original angular coordinates, the skewness at the saddles tends to zero as the splitting and density shortfall vanish.
 
 Section 4 identifies the four limiting saddles with four nodes of the Segre cubic studied in [A K3 Period for the Density of Sample Skewness at Zero](https://github.com/tavisrudd/skewness-k3). The same four sign partitions label the oscillators on which two binary states agree in [Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators](https://github.com/tavisrudd/conference-noise-metastability).
 

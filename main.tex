@@ -207,8 +207,43 @@ At radius $\delta$ join the direction to $(1,1,-1)/\sqrt3$ by normalizing the st
 It is uniformly negative on $[\delta/\sqrt3,\pi/2]$. Continuity preserves this inequality. The four corner centres now coincide modulo $2\pi$, and removing the remaining $O(s)$ offsets stays near synchrony, strictly below the initial energy. This gives the matching upper bound.
 \end{proof}
 
-\section{The four saddles on the Cayley cubic}\label{sec:cayley}
+\section{How skewness selects the four limiting saddles}\label{sec:cayley}
 
+\paragraph{The sign of the energy change.}
+The four changes $d_k$ in successive angular differences have mean zero.
+Write $\sigma^2=\tfrac14\sum d_k^2=x^2+y^2+z^2$.
+For $\sigma>0$ their skewness is
+\[
+ G_4(d)=\frac{\sum d_k^3}{4\sigma^3}=\frac{6xyz}{\sigma^3}.
+\]
+At $s=0$ the sign has an exact energetic meaning. Pairing the first two
+sines and the last two gives
+\[
+ -\sum_k\sin d_k=2\sin x\,\bigl(\cos(y-z)-\cos(y+z)\bigr)
+ =4\sin x\sin y\sin z.
+\]
+Thus for $|x|,|y|,|z|<\pi$ the energy increment of the rigid square has
+the sign of $G_4$, including zero. On the soft plane $z=0$ this gain
+vanishes. In the split model the third rotation costs energy, but
+minimizing $w^2+2uvw$ over $w$ gives the gain $-u^2v^2$.
+
+\paragraph{Why there are four passes.}
+Now form $\widetilde d$ from the \emph{rescaled} rotations $u,v,w$ by
+the same rule and put $p=u^2+v^2+w^2$. For $p>0$,
+\[
+ F=p+\tfrac13 p^{3/2}G_4(\widetilde d)+|R|^2/2
+ \ \ge\ p-2(p/3)^{3/2}+|R|^2/2 .
+\]
+Indeed $|uvw|\le(p/3)^{3/2}$ by the arithmetic--geometric mean inequality.
+The lower bound is positive for $0<p<27/4$, so every path from the origin to negative energy crosses $p=3$.
+There the cost is at least one, attained only for $R=0$ and
+$|u|=|v|=|w|=1$ with $uvw=-1$. These are exactly the four permutations
+of $(-3,1,1,1)$ in $\widetilde d$. Each radial path through one of them
+has cost $3\lambda^2-2\lambda^3$ at scale $\lambda\ge0$, maximal at
+$\lambda=1$. Thus extremal negative skewness gives both the passes and
+their height in the limiting model.
+
+\paragraph{The critical surface.}
 Set $R=0$. Completing the square gives
 \[
  1-F=(1-u^2)(1-v^2)-(w+uv)^2
@@ -216,7 +251,12 @@ Set $R=0$. Completing the square gives
 \]
 The component of $F<1$ containing zero consists precisely of positive definite matrices in this display. Positive definiteness persists until the determinant vanishes, and the positive definite set is convex. Its projection is the open square $(-1,1)^2$. The boundary lies on the classical Cayley cubic \cite{PSW}. The four sign triples with $uvw=-1$ are its nodes. At $(-1,-1,-1)$ the three-variable Hessian of $F$ has eigenvalues $-2,4,4$. Changing two signs preserves the potential. The breathing block is the identity. Thus the four limiting saddles persist by $C^2$ convergence, without any assertion that their heights coincide at finite splitting.
 
-One can see the four points inside the Segre cubic as well \cite{Huy}. Form $d$ as in Section~\ref{sec:branch} with $(u,v,w)$ in place of $(x,y,z)$. With homogenizing variable $h_0$ set
+At the corresponding physical saddles the scaling in Section~\ref{sec:pass}
+gives $|x|,|y|\asymp s^2\sqrt\tau$ and $|z|\asymp s^2\tau$.
+Consequently $-G_4(d)\asymp\sqrt\tau$ tends to zero. The $3:1$ ratio
+holds in the limiting rescaled variables and on the chosen outer ray.
+
+One can see the four points inside the Segre cubic as well \cite{Huy}. Write $d=\widetilde d$ for this calculation. With homogenizing variable $h_0$ set
 \[
  Y=(-h_0-d_0,-h_0-d_1,-h_0-d_2,-h_0-d_3,2h_0,2h_0).
 \]
@@ -224,9 +264,30 @@ This parametrizes the linear space $\sum Y_i=0$, $Y_5=Y_6$ bijectively. Since $\
 \[
  \sum Y_i^3=12\bigl(h_0^3-h_0(u^2+v^2+w^2)-2uvw\bigr).
 \]
-At $h_0=1$ the critical surface is exactly this section of the six-observation zero-skewness cubic \cite{skew}. Each saddle gives a permutation of $(-3,1,1,1)$ for $d$. The resulting four sign partitions are precisely the rows on which columns five and six agree in the binary-state array of \cite[Eq.~(7)]{noise}. This correspondence concerns the limiting energy surface. The ratio $3:1$ describes the rescaled coordinates here and the chosen outer ray in Section~\ref{sec:pass}. At the physical saddles $z$ is smaller than $x,y$ by a factor of order $\sqrt\tau$.
+The chart $h_0=1$ identifies the critical surface with the part $Y_5=Y_6\ne0$ of the projective six-observation zero-skewness cubic \cite{skew}. At the four passes, $Y/2$ has two final entries $+1$ and a single $+1$ among the first four. These are the four nodes where the last two signs agree, oriented to make both positive.
+
+\paragraph{What the four signs determine in a conference network.}
+The same signs determine a coupling block in the ten-oscillator model
+of \cite[Eq.~(7)]{noise}. Switch the rows of its binary-state array to
+make column five positive. On the four rows where columns five and six
+agree, the rows are exactly the vectors $Y/2$ above. Two distinct rows
+differ in two places, so their inner product is two. With $J_4$ the
+all-ones matrix, the row Gram matrix is $4I_4+2J_4$. Subtracting
+$3I_4$ from half this matrix gives the agreement block $J_4-I_4$
+of the switched coupling.
+
+Let $M$ be the block coupling these four oscillators to the other six.
+The full coupling squares to $9I_{10}$, so
+\[
+ MM^\top=9I_4-(J_4-I_4)^2=8I_4-2J_4.
+\]
+On the three-dimensional space perpendicular to the constant vector,
+$MM^\top/9$ therefore has eigenvalue $8/9$. This recovers the factor
+in the restoring rates along the switching arc \cite[Section~3]{noise}.
+The energy along the arc itself is constant.
 
 \input{disclosure}
+\clearpage
 \begin{thebibliography}{9}\raggedright
 \bibitem{TSS} A. Townsend, M. Stillman and S. H. Strogatz,
 Dense networks that do not synchronize and sparse ones that do,
