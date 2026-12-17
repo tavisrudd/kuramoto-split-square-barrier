@@ -1,0 +1,264 @@
+\pdftrailerid{}
+\documentclass[10pt]{article}
+\usepackage[a4paper,landscape,left=15mm,right=15mm,top=14mm,bottom=15mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,stix2,plex-mono,microtype,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{282820}
+\definecolor{blue}{HTML}{254C87}
+\definecolor{red}{HTML}{AD3D28}
+\definecolor{gold}{HTML}{94712B}
+\definecolor{secondary}{HTML}{514F45}
+\definecolor{quiet}{HTML}{F0F0EF}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\newcommand{\sizeat}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\mono}[1]{{\color{blue}\ttfamily\sizeat{9}{11}#1}}
+\newcommand{\captionline}[1]{\par{\color{secondary}\sizeat{9.5}{11.5}#1\par}}
+\newcommand{\argumentlabel}[1]{{\color{secondary}\itshape\sizeat{9.5}{11.5}#1}}
+\newsavebox{\panelheading}
+\newcommand{\sub}[2]{%
+ \sbox{\panelheading}{{\sizeat{16}{18}#1}\hspace{6pt}\argumentlabel{#2}}%
+ \ifdim\wd\panelheading>\linewidth
+   \PackageError{visual-proof}{Panel heading and argument label exceed the column}{Shorten the panel heading.}%
+ \fi
+ \noindent\makebox[\linewidth][s]{{\sizeat{16}{18}#1}\hspace{6pt}\hfill\argumentlabel{#2}}%
+ \par\vspace{6pt}}
+\newcommand{\hr}{\par{\color{quiet}\hrule height .8pt}\par}
+\newcommand{\plate}[4]{\newpage\def\pageno{#1}%
+ \mono{VISUAL GUIDE / 0#1 / #2}\par\vspace{8pt}
+ {\sizeat{22}{25}#3\par}\vspace{4pt}
+ {\sizeat{12}{14}#4\par}\vspace{11pt}\hr\vspace{13pt}}
+\newcommand{\takeaway}[1]{\par\vfill\hr\vspace{10pt}
+ {\centering\sizeat{13}{16}\bfseries #1\par}
+ \vspace{15pt}\repo\hfill\mono{\pageno/5}}
+\newenvironment{panel}{\begin{minipage}[t]{.483\linewidth}\sizeat{10.5}{12.6}\raggedright}{\end{minipage}}
+\newenvironment{fig}{\par\vspace{8pt}\centering\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,line cap=round,line join=round,every node/.style={font=\sizeat{10.5}{12.6}}]
+ \path[use as bounding box] (0,0) rectangle (12,5.4);}
+ {\end{tikzpicture}\par\vspace{7pt}\raggedright}
+\tikzset{axis/.style={secondary,thin,->},solidline/.style={blue,line width=1.2pt},
+ other/.style={gold,densely dashed,line width=1.1pt},highlight/.style={red,line width=1.3pt}}
+\hypersetup{pdftitle={The energy barrier to synchrony},pdfauthor={Tavis Rudd},pdflang={en},pdfsubject={A visual guide to The Energy Barrier to Synchrony in a Split Square of Kuramoto Oscillators}}
+\begin{document}\color{ink}\sizeat{10.5}{12.6}
+\newcommand{\repo}{\href{https://github.com/tavisrudd/kuramoto-split-square-barrier}{\mono{github.com/tavisrudd/kuramoto-split-square-barrier}}}
+\newcommand{\well}[1]{
+\fill[blue!7] (-1,-1) rectangle (1,1);
+\foreach \a in {.19,.36,.51,.64,.75,.84,.91,.96,.99}{
+\draw[blue!72,line width=.55pt] plot[domain=0:360,samples=121,smooth,variable=\t] ({sqrt(\a)*cos(\t)},{sqrt(\a)*sin(\t)/sqrt(1-\a*cos(\t)^2)});
+}
+\draw[solidline] (-1,-1) rectangle (1,1);
+\ifnum#1=1 \draw[other] (0,0) circle[radius=1.414214];\fi
+\foreach \a in {-1,1}\foreach \b in {-1,1}{
+\fill[red] (\a,\b) circle[radius=2.8pt];}
+\fill[ink] (0,0) circle[radius=2pt];}
+\mono{VISUAL GUIDE / KURAMOTO OSCILLATORS}\par\vfill
+\begin{minipage}{.466\linewidth}
+{\sizeat{36}{40}The energy barrier\\to synchrony\par}
+\vspace{14pt}{\sizeat{15}{19}A visual guide to the proof\\in five plates\par}
+\vspace{28pt}{\sizeat{13}{16}The Energy Barrier to Synchrony in a Split\\Square of Kuramoto Oscillators\par}
+\vspace{10pt}\mono{Tavis Rudd / December 2026}
+\end{minipage}\hfill
+\begin{minipage}{.50\linewidth}\centering
+\begin{tikzpicture}[x=3.65cm,y=3.65cm]
+\well{1}
+\draw[highlight,->,>=Stealth] (0,0)--(1.23,1.23);
+\end{tikzpicture}\par\raggedright
+\captionline{\argumentlabel{illustration}\quad The curves show the reduced energy. The four corners minimize the cost of reaching the dashed circle from the centre.}
+\end{minipage}\par\vfill
+\repo\hfill\mono{A visual guide in five plates}
+
+\plate{1}{THE SPLIT SQUARE}{Splitting three corners and thinning links give a stable state}{Each dot stands for a group of identical oscillators. Its angle on the circle is the phase of that group.}
+\begin{panel}
+\sub{Energy changes cancel at one corner}{local argument}
+Join neighbouring corners of a square. The two neighbours of $A$ pull equally in opposite directions. Try turning $A$ by an angle $\delta$.
+\begin{fig}
+\begin{scope}[shift={(4,2.65)}]
+\draw[secondary] (0,0) circle(2);
+\draw[solidline] (2,0)--(0,2)--(-2,0)--(0,-2)--cycle;
+\draw[other] (0,2)--(22:2)--(0,-2);
+\foreach \a/\n/\pos in {0/A/right,90/B/above,180/C/left,270/W/below}{
+\fill[blue] (\a:2) circle(3pt) node[\pos=3pt] {$\n$};}
+\draw[highlight,->] (0:2.45) arc(0:22:2.45) node[right] {$\delta$};
+\fill[red] (22:2) circle(3pt);
+\end{scope}
+\node[anchor=west] at (7.65,3.6) {$AB:\ -\sin\delta$};
+\node[anchor=west] at (7.65,1.65) {$AW:\ +\sin\delta$};
+\end{fig}
+\captionline{Energy changes per unit link mass. The two affected edges have the same weight and their changes cancel exactly.}
+\vspace{10pt}
+For several corners turning together, the quadratic term still vanishes. Every adjacent pair has $\cos(\pi/2)=0$. Now the cubic term can decide which way is downhill.
+\end{panel}\hfill
+\begin{panel}
+\sub{Three split corners and one intact corner}{from the paper}
+O'Keeffe splits three corners and corrects the link densities along a path to balance the forces. Put $s$ for the small splitting angle and $t=q_*-q$ for the shortfall in the baseline crossed-link density.
+\begin{fig}
+\begin{scope}[shift={(4,2.65)}]
+\draw[secondary] (0,0) circle(2);
+\foreach \a/\b in {-10/76,10/104,76/170,104/190,170/270,190/270,270/10,270/-10}{\draw[solidline] (\a:2)--(\b:2);}
+\foreach \a/\b in {-10/104,10/76,76/190,104/170}{\draw[other] (\a:2)--(\b:2);}
+\foreach \a/\b in {-10/10,76/104,170/190}{\draw[highlight] (\a:2)--(\b:2);}
+\foreach \a in {-10,10,76,104,170,190,270}{\fill[ink] (\a:2) circle(2.7pt);}
+\foreach \a/\n in {0/A,90/B,180/C,270/W}\node at (\a:2.38) {$\n$};
+\end{scope}
+\draw[other] (7.1,3.9)--(8,3.9) node[right,ink] {thinned links};
+\draw[solidline] (7.1,2.7)--(8,2.7) node[right,ink] {full at $s=0$};
+\draw[highlight] (7.1,1.5)--(8,1.5) node[right,ink] {inside a pair};
+\end{fig}
+\captionline{\argumentlabel{illustration}\quad Splitting enlarged. The middle offset is about $1.398s$. Every link shown has positive density for small $s,t$.}
+\vspace{10pt}
+Changing a pair's separation costs energy even in the limit. After these separations adjust, two collective rotations have stiffness of order $s^2(s+t)$ and a third has order $s^2$ (Section 2).
+\end{panel}
+\takeaway{Two rotations soften faster than the third as the splitting and density shortfall vanish.}
+
+\plate{2}{THREE ROTATIONS}{Adjusting the third rotation lowers the energy}{Call the changes of the four successive phase differences $d_0,d_1,d_2,d_3$. Their sum is zero.}
+\begin{panel}
+\sub{The cubic coupling is a product}{local argument}
+Read each column downwards. The changes add around the square. Each column sums to zero, so any combination closes up.
+\begin{fig}
+\foreach \i/\n in {0/x,1/y,2/z}{\node[blue] at (4.8+2.25*\i,4.9) {\large$\n$};}
+\foreach \i/\n/\a/\b/\c in {0/AB/+/+/+,1/BC/+/-/-,2/CW/-/-/+,3/WA/-/+/-}{
+\node at (1.9,4-1.02*\i) {$\n$};
+\foreach \j/\val in {0/\a,1/\b,2/\c}{\node at (4.8+2.25*\j,4-1.02*\i) {\Large$\val$};}}
+\draw[quiet,line width=1pt] (1,4.47)--(10.5,4.47);
+\draw[highlight,rounded corners] (3.85,3.62) rectangle (10.2,4.39);
+\end{fig}
+\captionline{For example $d_0=x+y+z$. Multiply across any row. The product of its three signs is always positive.}
+\vspace{10pt}
+Expand $\sum d_i^3$. Every term with an odd power of just one variable cancels down its column. Each row supplies $6xyz$, giving $24xyz$. At $z=0$ all of it disappears.
+\end{panel}\hfill
+\begin{panel}
+\sub{Minimization over the third rotation}{visual proof}
+Section 3 rescales the soft rotations $x,y$ to $u,v$ and the stiffer $z$ to $w$. In units of order $s^6(s+t)^2$ the limiting cost is
+$F=u^2+v^2+w^2+2uvw$. Fix $u,v$ and vary $w$.
+\begin{fig}
+\draw[axis] (1,1)--(11,1) node[right] {$w$};
+\draw[axis] (7,0.55)--(7,5) node[above] {$F$};
+\draw[solidline] plot[domain=-1.93:.28,samples=60] ({7+2.8*\x},{1+1.5*(1+(\x+1)^2)});
+\draw[other] (4.2,1)--(4.2,2.5)--(8.7,2.5);
+\fill[red] (4.2,2.5) circle(3pt) node[below left=4pt] {$F=1$};
+\fill[ink] (7,4) circle(2.7pt) node[right=6pt] {$F=2$};
+\node[below] at (4.2,1) {$-1$};\node[below right] at (7,1) {$0$};
+\draw[highlight,->] (8.7,4)--(8.7,2.58);
+\node[right] at (8.85,3.2) {gain $1$};
+\end{fig}
+\captionline{The slice $u=v=1$ has $F=1+(w+1)^2$. The lower dot costs half as much as the point at $w=0$.}
+\vspace{10pt}
+For any $u,v$ complete the square. The choice $w=-uv$ removes the entire last term in
+\[
+ F=u^2+v^2-u^2v^2+(w+uv)^2 .
+\]
+\end{panel}
+\takeaway{Minimizing over the third rotation reduces the scaled energy by $u^2v^2$.}
+
+\plate{3}{THE LEAST COST}{The diagonal attains the lower bound for escape}{In the limiting energy choose the best third rotation. Write $f(u,v)=u^2+v^2-u^2v^2$.}
+\begin{panel}
+\sub{Every escape path crosses the circle}{visual proof}
+Every continuous path from zero to $f<0$ must leave the disk $u^2+v^2\le2$. For $P=u^2+v^2\le2$, we have $f\ge P-P^2/4\ge P/2$.
+\begin{fig}
+\begin{scope}[shift={(5.7,2.65)},x=1.68cm,y=1.68cm]
+\well{1}
+\draw[highlight,->] (0,0)--(1.24,1.24);
+\node[right] at (1.05,1) {$(1,1)$};
+\node[left] at (-1.42,0) {$u^2+v^2=2$};
+\end{scope}
+\end{fig}
+\captionline{The four corners lie on the circle. Blue curves are level sets inside the square. The circle meets its boundary only at the corners.}
+\vspace{10pt}
+On the circle $u^2v^2\le (u^2+v^2)^2/4=1$, with equality just at the four marked points. Thus $f\ge1$ there. Moving $w$ away from its preferred value only raises the cost.
+\end{panel}\hfill
+\begin{panel}
+\sub{The diagonal has maximum cost one}{visual proof}
+Set $u=v=\lambda$ and $w=-\lambda^2$. Along this path the cost is $2\lambda^2-\lambda^4=1-(1-\lambda^2)^2$.
+\begin{fig}
+\draw[axis] (.7,1.35)--(11.35,1.35) node[right] {$\lambda$};
+\draw[axis] (1,.3)--(1,4.9) node[above] {$f$};
+\draw[other] (1,4.1)--(7.35,4.1)--(7.35,1.35);
+\draw[highlight] plot[domain=0:1.47,samples=90] ({1+6.35*\x},{1.35+2.75*(2*\x*\x-\x^4)});
+\fill[red] (7.35,4.1) circle(3pt) node[above=4pt] {maximum at $\lambda=1$};
+\node[below left] at (9.98,1.35) {$\sqrt 2$};
+\foreach \x/\v in {1/0,7.35/1}{\node[below=3pt,fill=white,inner sep=1pt] at (\x,1.21) {$\v$};}
+\node[left] at (1,4.1) {$1$};
+\end{fig}
+\captionline{The diagonal reaches height one at $\lambda=1$, returns to the starting energy at $\sqrt2$ and then drops below it.}
+\vspace{10pt}
+This proves the limiting minimax value. Section 3 closes the disk in the other directions and controls the error for the actual seven phases.
+\end{panel}
+\takeaway{The least possible maximum energy increase in the limiting model is one.}
+
+\plate{4}{THE CAYLEY CUBIC}{The four limiting saddles are nodes of the Cayley cubic}{Restore the third coordinate. The level $F=1$ is a cubic surface. Its four singular points lie over the four corners.}
+\begin{panel}
+\sub{Four sign triples give four saddles}{local argument}
+At the corners $w=-uv$. All three partial derivatives of $F$ vanish. Use the signs from plate 2 on the normalized coordinates $u,v,w$.
+\begin{fig}
+\foreach \i/\a/\b/\c/\p in {0/1/1/-1/2,1/1/-1/1/3,2/-1/1/1/1,3/-1/-1/-1/0}{
+\node[anchor=east] at (3.6,4-1.05*\i) {$(\a,\b,\c)$};
+\foreach \j in {0,1,2,3}{
+\ifnum\j=\p \node[red,draw=red,circle,inner sep=2pt] at (5.3+1.61*\j,4-1.05*\i) {$-3$};
+\else\node at (5.3+1.61*\j,4-1.05*\i) {$1$};\fi}}
+\node[blue] at (2.3,4.97) {$(u,v,w)$};
+\foreach \j in {0,1,2,3}{\node[blue] at (5.3+1.61*\j,4.97) {$d_{\j}$};}
+\end{fig}
+\captionline{Here $d$ is formed after rescaling. These entries give the directions in the cubic model. Actual angular changes have different scales.}
+\vspace{9pt}
+For example $(1,1,-1)$ gives $(1,1,-3,1)$. Section 4 gives the Hessian eigenvalues $-2,4,4$. Each singular point is a node and an index-one saddle.
+\end{panel}\hfill
+\begin{panel}
+\sub{The section with the last entries equal}{visual proof}
+Form six entries $Y=(-1-d_0,\ldots,-1-d_3,2,2)$. They sum to zero. On the four rows at left, read off the signs of $Y/2$.
+\begin{fig}
+\foreach \i/\p in {0/2,1/3,2/1,3/0}{
+\foreach \j in {0,1,2,3,4,5}{
+\pgfmathtruncatemacro{\pos}{(\j==\p)||(\j>3)}
+\ifnum\pos=1 \node[red,circle,draw=red,inner sep=2pt] at (1.8+1.63*\j,4-1.05*\i) {$+$};
+\else\node at (1.8+1.63*\j,4-1.05*\i) {$-$};\fi}}
+\foreach \j in {1,...,6}{\node[blue] at (.17+1.63*\j,4.97) {$Y_{\j}$};}
+\draw[other] (7.46,.35)--(7.46,4.52);
+\end{fig}
+\captionline{Choose the third plus sign in any of the first four columns. These are all three-against-three partitions keeping the final pair together.}
+\vspace{9pt}
+The Segre cubic has $\sum Y_i=\sum Y_i^3=0$ up to scale. Expanding gives $\sum Y_i^3=12(1-F)$. Singularity means the gradient entries $3Y_i^2$ all agree. With $Y_5=Y_6$, this gives exactly the four rows up to overall sign.
+\end{panel}
+\takeaway{The four limiting saddles correspond to the four Segre nodes in the section $Y_5=Y_6$.}
+
+\plate{5}{SYNCHRONY}{The escape path continues to synchrony at the same leading cost}{Section 3 extends the diagonal below the starting energy and turns it onto the path at left. Take $s>0$, $t\ge0$ and $s+t\to0$.}
+\begin{panel}
+\sub{The four centres coincide at $\theta=\pi/2$}{local argument}
+In physical angles take $d=(\theta,\theta,-3\theta,\theta)$. Fix $W$ and move $A,B,C$ by $-\theta,-2\theta,-3\theta$ respectively.
+\begin{fig}
+\foreach \xx/\ang/\txt in {2/0/0,6/45/{\pi/4},10/90/{\pi/2}}{
+\begin{scope}[shift={(\xx,3)}]
+\draw[secondary] (0,0) circle(1.52);
+\foreach \i in {0,1,2}{
+\pgfmathsetmacro{\aa}{90*\i-(\i+1)*\ang}
+\draw[blue!60] (0,0)--(\aa:1.52);
+\fill[blue] (\aa:1.52) circle(3pt);}
+\draw[highlight] (270:1.52) circle(5pt);
+\node at (0,-2.19) {$\theta=\txt$};
+\end{scope}}
+\end{fig}
+\captionline{Exact centre angles along the outer path, shown from zero for reference. The ring marks $W$. The small offsets of the halves are omitted.}
+\vspace{8pt}
+At zero splitting the energy change, divided by the common adjacent link mass, is $-3\sin\theta+\sin3\theta=-4\sin^3\theta$. From a fixed positive angle to $\pi/2$ this stays strictly negative. By continuity the margin persists for small $s,t$. Merging the remaining halves near synchrony stays below the starting energy.
+\end{panel}\hfill
+\begin{panel}
+\sub{The eighth power at $t=0$}{from the paper}
+Put $t=0$ and let $s$ tend to zero. Section 3 gives the sizes of the physical rotations needed for a unit step in the scaled variables.
+\begin{fig}
+\foreach \i/\a/\b/\c in {0/x/3/5,1/y/3/5,2/z/2/6}{
+\node at (.7,4.35-1.42*\i) {$\a$};
+\foreach \j in {1,...,\b}{\fill[blue!14,draw=blue] (1.3+.58*\j,4.1-1.42*\i) rectangle ++(.48,.48);}
+\foreach \j in {1,...,\c}{\fill[gold!15,draw=gold] (4.6+.58*\j,4.1-1.42*\i) rectangle ++(.48,.48);}}
+\node[blue] at (2.7,5.06) {stiffness};
+\node[gold] at (6.7,5.06) {amplitude squared};
+\foreach \i in {0,1,2}{\node at (10.32,4.35-1.42*\i) {$s^8$};}
+\end{fig}
+\captionline{Each tile contributes a factor $s$. Count three plus five tiles in either of the first two rows and two plus six in the third.}
+\vspace{8pt}
+At the endpoint $x,y$ have size $s^{5/2}$ and $z$ has size $s^3$. Thus $s^3 x^2$, $s^3 y^2$, $s^2 z^2$ and $xyz$ all have order $s^8$.
+\end{panel}
+\takeaway{For this weighted branch, escape to lower energy and synchrony have the same leading cost, of order $s^6(s+t)^2$.}
+\end{document}

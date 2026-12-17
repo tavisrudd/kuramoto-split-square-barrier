@@ -1,0 +1,23 @@
+{
+  "title": "The Energy Barrier to Synchrony in a Split Square of Kuramoto Oscillators",
+  "description": "How high must the energy rise before a stable nonsynchronous state can reach synchrony? For O’Keeffe’s weighted seven-cluster family with its path correction, we prove that reaching synchrony costs the same to leading order as first reaching a state below the starting energy. Let s > 0 be the angular splitting and t ≥ 0 the shortfall in the baseline crossed-link density from its critical value. As s + t → 0, the barrier has order s⁶(s + t)². At t = 0 it vanishes to eighth order in s. Three collective rotations give a limiting potential whose critical level is a Cayley cubic. A path through a saddle of this limiting potential gives the leading cost. We extend the corresponding path in the seven phases all the way to synchrony.",
+  "creators": [
+    {
+      "name": "Rudd, Tavis",
+      "orcid": "0009-0003-6405-3275",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "Kuramoto model",
+    "synchronization",
+    "energy barriers",
+    "Cayley cubic",
+    "Segre cubic"
+  ],
+  "notes": "Correspondence: tavis@damnsimple.com"
+}
