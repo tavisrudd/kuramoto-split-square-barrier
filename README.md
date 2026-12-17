@@ -1,5 +1,7 @@
 # The Energy Barrier to Synchrony in a Split Square of Kuramoto Oscillators
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25317096-blue.svg)](https://doi.org/10.5281/zenodo.25317096) · Originally published 2026-12-17 ([10.5281/zenodo.25317097](https://doi.org/10.5281/zenodo.25317097))
+
 Tavis Rudd · December 2026
 
 [Manuscript (PDF)](https://tavisrudd.github.io/kuramoto-split-square-barrier/main.pdf) · [Visual guide (PDF)](https://tavisrudd.github.io/kuramoto-split-square-barrier/visual_proof/guide.pdf) · [TeX source](main.tex) · [Build](#build)
@@ -79,7 +81,7 @@ AI-assisted material, and assumes responsibility for all content.
 
 ## Citation
 
-Tavis Rudd, *The Energy Barrier to Synchrony in a Split Square of Kuramoto Oscillators*, December 2026.
+Tavis Rudd, *The Energy Barrier to Synchrony in a Split Square of Kuramoto Oscillators*, December 2026, DOI [10.5281/zenodo.25317096](https://doi.org/10.5281/zenodo.25317096).
 
 ## License
 
