@@ -74,8 +74,13 @@ Links within a corner have density one, those between opposites zero. On adjacen
 Define
 \[
  \alpha=\omega-1-q(1+\omega),\quad \beta=1-\omega-q(1+\omega),\quad
- U_0=2+\omega^2+(\alpha^2-\rho^2)/2 .
+ U_{\rm d}=2+\omega^2+(\alpha^2-\rho^2)/2 .
 \]
+The link parameter $U_0$ in \cite[Eq.~(A3)]{OK} is
+\[
+ U_0=U_{\rm d}+\tfrac12\bigl((1+q)^2\omega^2-q^2-6q-1\bigr).
+\]
+The bracket vanishes at $q_*$ and is $O(t)$ along the branch. We keep it because $\omega$ stays fixed as $q$ varies.
 Write $g=\omega(\omega+1)-U_0/2$, $j=U_0/2-\omega(\omega-1)$ and $\kappa=19/10$. In minus, plus order take
 \[
  p'_{AB}=\begin{pmatrix}g&0\\j&0\end{pmatrix}
@@ -116,19 +121,20 @@ Write $\xi=(x,y,z)$. At $s=0$ the Hessian in $r$ at the origin is $a^2 I$. Thus 
 
 To compute its Hessian put $r=s\zeta$ in the full Hessian form and divide by $a^2s^2$. In the limit $s\to0$ this is \cite[Appendix A, (I4) and (A2)]{OK}
 \[
- U_0(d_0^2+d_1^2)+(4(2+\omega^2)-U_0)(d_2^2+d_3^2)
+ U_0(d_0^2+d_1^2)+(2(2+\omega^2)-U_0)(d_2^2+d_3^2)
  -|b(d)|^2+|\zeta-b(d)|^2,
 \quad
 \]
 \[
  b(d)=(\alpha d_0-\rho d_3,\ \beta(d_0+d_1),\ \alpha d_1-\rho d_2).
 \]
+For $AB$ the coefficient is $(\omega-1)g+(\omega+1)j=U_0$. For the links to $W$ the common mass factor $\rho$ cancels the denominator in $p'_{AW}$. The two cosines have opposite slopes of unit magnitude, so the weighted difference is $(g+2-2\kappa)-(j-2-2\kappa)=2(2+\omega^2)-U_0$.
 The ordered sum in \cite[Eq.~(7c)]{OK} is twice our Hessian form. Minimize in $\zeta$ and divide by two for the quadratic energy. With $P_0=2(2+\omega^2)$ the coefficients of $x^2,y^2,z^2$ are
 \[
  P_0-(\alpha+\rho)^2-2\beta^2,\qquad
  P_0-(\alpha-\rho)^2,\qquad P_0-(\alpha+\rho)^2 .
 \]
-The mixed terms vanish by the choice of $U_0$. The first two entries vanish at $q_*$ by its defining equations. Their $t$ derivatives are $A_t,B_t$.
+The sole mixed term is $4(U_0-U_{\rm d})yz$. Indeed the first two squared differences contribute $2U_0 yz$ after division by two, the last two contribute $-2(P_0-U_0)yz$, and the subtraction of $|b(d)|^2/2$ contributes $-2(\alpha^2-\rho^2)yz$. Thus the mixed term is $O(t)|yz|$ in magnitude. The first two diagonal entries vanish at $q_*$ by its defining equations. Their $t$ derivatives are $A_t,B_t$.
 
 \paragraph{How splitting changes the stiffnesses.}
 We give this calculation because at $t=0$ it supplies the entire leading stiffness of the first two modes. Write $p_2$ for the coefficient of $s^2$ in $P$. Orient the blocks in the order $AB,BC,CW,WA$. On an adjacent edge $ij$ in block $k$, put $\ell=\sg_i-\sg_j$, $k_{ij}=k_i-k_j$ with $k_i=\pm\zeta_{\rm corner}/2$ on a half and zero on $W$. The cosine is $\sin(s\ell)$. The $s$ derivative at zero of the minimized scaled Hessian is the sum, with weights $m_i m_j/a^2$, of
@@ -158,7 +164,7 @@ Put $\tau=s+t$, $a_x=A_t t+A_s s$ and $a_y=B_t t+B_s s$. Both are comparable to 
  |\mathcal E|\ \le{}& c\left[s^2\{\tau^2(x^2+y^2)+\tau |z||\xi|\}
                     +\tau|\xi|^3+|\xi|^4\right].\nonumber
 \end{align}
-All coefficients are analytic in a fixed neighbourhood. In particular the quadratic form is positive for small parameters, by absorbing the mixed terms into the $z^2$ term and an $O(\tau^2)$ correction on the other two coordinates.
+The term $4s^2(U_0-U_{\rm d})yz$ is covered by the $\tau |z||\xi|$ bound inside the braces. Choosing $U_{\rm d}$ in the link data instead removes this mixed term and gives the same leading barrier, since the splitting derivatives at $q_*$ use only the common endpoint value. All coefficients are analytic in a fixed neighbourhood. In particular the quadratic form is positive for small parameters, by absorbing the mixed terms into the $z^2$ term and an $O(\tau^2)$ correction on the other two coordinates.
 
 \paragraph{A lower bound for every escape path.}
 Use the change of variables

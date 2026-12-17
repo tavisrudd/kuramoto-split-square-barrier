@@ -60,7 +60,7 @@ $$
 f(u,v)=1-(1-u^2)(1-v^2).
 $$
 
-Every path from the origin to negative energy crosses the circle $u^2+v^2=2$, where $f$ is at least one. The diagonal reaches one at $(1,1)$ and then descends. For the seven phases, the proof bounds the energy in the other directions and continues the descent to synchrony. The result concerns the weighted branch in [O’Keeffe’s construction](https://arxiv.org/abs/2610.21271v2).
+Every path from the origin to negative energy crosses the circle $u^2+v^2=2$, where $f$ is at least one. The diagonal reaches one at $(1,1)$ and then descends. For the seven phases, the proof bounds the energy in the other directions and continues the path to synchrony below the starting energy after the initial descent. The result concerns the weighted branch in [O’Keeffe’s construction](https://arxiv.org/abs/2610.21271v2).
 
 ## Related geometry
 
