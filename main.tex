@@ -26,7 +26,7 @@ How high must the energy rise before a stable nonsynchronous state can reach syn
 
 Four equal groups of oscillators sit a quarter turn apart. Join adjacent groups completely and leave opposite groups unconnected. Rotate one group a little. Its two neighbours pull equally in opposite directions. Even for simultaneous rotations the quadratic energy vanishes, since every link between groups has cosine zero. The first term that distinguishes the directions of motion is cubic.
 
-Townsend, Stillman and Strogatz \cite{TSS} studied the degeneracy of this square. O'Keeffe \cite{OK} split three corners in two and thinned some links. He obtained strict local minima at connectivities approaching the sharp threshold \cite{sharp}. The remark after Lemma~3 in \cite[Appendix A]{OK} identifies two soft rotations and reports the order of their stiffness even at the endpoint. We ask how far up in energy a path must go to get out of one of these minima.
+Townsend, Stillman and Strogatz \cite[Section~III.A]{TSS} found a family of dense networks with just this degeneracy. For eight oscillators their simulations showed an escape time of order $1/\varepsilon$ from perturbations of size $\varepsilon$ \cite[Fig.~3]{TSS}. They asked whether a change in the network could stabilize the square. O'Keeffe \cite{OK} split three corners in two and thinned some links. He obtained strict local minima at connectivities approaching the sharp threshold \cite{sharp}. How much energy does it take to leave one of these minima and reach synchrony?
 
 We use the seven phases of the weighted model, modulo common rotation. For masses $m_i$ summing to one and symmetric link densities $P_{ij}$, set
 \[
@@ -50,14 +50,19 @@ Take the path-corrected branch of \cite[Table II and Appendix A]{OK} specified i
 In particular, at $q=q_*$ the leading term is $a_*^2 A_s B_s s^8/K$.
 \end{theorem}
 
-The cubic vanishes on the plane of the two soft rotations. Holding the third rotation fixed would therefore lose the escape mechanism. Let it adjust instead. After rescaling, the three rotations cost
+The limiting cubic vanishes on the plane of the two soft rotations. Holding the third rotation fixed would therefore lose the escape mechanism. Let it adjust instead. After rescaling, the three rotations cost
 \[
  u^2+v^2+w^2+2uvw
  =1-(1-u^2)(1-v^2)+(w+uv)^2.
 \]
-On the circle $u^2+v^2=2$ the cost is at least one. The diagonal $u=v$, with $w=-uv$, reaches one and then descends. The proof has to close off the other directions of escape and follow that descent out of the range of the local approximation.
+On the circle $u^2+v^2=2$ the cost is at least one. The diagonal $u=v$, with $w=-uv$, reaches one and then descends. Every path whose cost is asymptotically optimal must approach one of four passes in the rescaled coordinates. To reach synchrony we must also follow the descent beyond the range of the local approximation.
 
 The theorem concerns this weighted branch. At $t=0$ the actual minimum degree still falls short of the limiting connectivity. We do not infer a barrier for every graph of a given degree or a stochastic transition time.
+
+\paragraph{What earlier results tell us about the barrier.}
+Wiley, Strogatz and Girvan \cite{WSG} studied the sizes of the basins of twisted states on rings. A basin measures which initial conditions reach a state. A path height measures the least energy needed to leave it. For the nearest-neighbour ring, Berglund, Medvedev and Simpson \cite[Proposition~4.12 and Section~5.1]{BMS} identify the intervening saddles and compute barriers between twists. Their condition $1\le |q_{\rm twist}|<n/4$ excludes the quarter-turn state on four sites.
+
+For the unsplit square, Lepsveridze and Zhang \cite[Lemma~11]{LZ} lower the energy by rotating two adjacent groups in opposite directions. O'Keeffe \cite[Eq.~(8) and Fig.~4]{product} gives the exact product of three sines and the four minimizing directions of its cubic part on the unit sphere. His later argument \cite[Appendix~G]{sharp} treats disconnected pieces within groups at exactly coincident phases. In our problem the phases within a split corner differ by a small positive angle. The remark after Lemma~3 in \cite[Appendix~A]{OK} gives the order of the two weakest stiffnesses even at the endpoint. We use their coefficients to locate the positive barrier and show that no larger leading cost intervenes on the way to synchrony.
 
 \section{The split square and the two soft rotations}\label{sec:branch}
 
@@ -93,24 +98,6 @@ Reflect these entries by interchanging $A,C$ and reversing all half signs to get
 \]
 to make the phase gradient zero. To see why this works, the constant and linear terms of the gradient vanish by \cite[Appendix A, (I1)--(I2)]{OK}. In the mass-weighted balance equations each adjustable edge gives a column of the path incidence matrix multiplied by $m_i m_j\sin(\phi_i-\phi_j)$. These factors stay away from zero. The columns span the sum-zero space, so the correction is unique and jointly analytic of order $s^2$. The complete adjacent links have strictly negative first derivatives by the displayed formulas. All densities are therefore admissible for small $s,t$.
 
-\paragraph{Constants.}
-In the following display evaluate all right sides at $q_*$, with
-$U=-\omega(\omega^2-1)+\omega U_0/2-2\kappa$,
-$V=U_0/2-2\omega\kappa$ and $W_0=\omega-2\kappa$.
-\begin{equation}\label{eq:coeff}
-\begin{aligned}
- A_t&=-2\omega(\alpha+\rho)-4(1+\omega)\beta,
- &B_t&=-2(2+\omega)(\alpha-\rho),\\
- A_s&=2(U-W_0)(\alpha+\rho)+4V\beta,
- &B_s&=2(U+W_0)(\alpha-\rho),\\
- C_0&=2(2+\omega^2)-(\alpha+\rho)^2,
- &J&=8\rho,\qquad K=J^2/(4C_0).
-\end{aligned}
-\end{equation}
-For example the defining intervals give $3.2<U_0<3.4$,
-$-1<U-W_0<0$, $U+W_0<-4$, $V<-3$, $\beta<-1$,
-$0<\alpha+\rho<1$ and $\alpha-\rho<-2$. These bounds give all the required signs.
-
 \paragraph{Rotations and breathing.}
 Fix $W$. Displace the two halves at corner $i$ by $\eta_i\pm r_i/2$, where $r_i$ measures the change in their separation. Put
 \begin{align*}
@@ -135,6 +122,24 @@ The ordered sum in \cite[Eq.~(7c)]{OK} is twice our Hessian form. Minimize in $\
  P_0-(\alpha-\rho)^2,\qquad P_0-(\alpha+\rho)^2 .
 \]
 The sole mixed term is $4(U_0-U_{\rm d})yz$. Indeed the first two squared differences contribute $2U_0 yz$ after division by two, the last two contribute $-2(P_0-U_0)yz$, and the subtraction of $|b(d)|^2/2$ contributes $-2(\alpha^2-\rho^2)yz$. Thus the mixed term is $O(t)|yz|$ in magnitude. The first two diagonal entries vanish at $q_*$ by its defining equations. Their $t$ derivatives are $A_t,B_t$.
+
+\paragraph{Constants.}
+In the following display evaluate all right sides at $q_*$, with
+$U=-\omega(\omega^2-1)+\omega U_0/2-2\kappa$,
+$V=U_0/2-2\omega\kappa$ and $W_0=\omega-2\kappa$.
+\begin{equation}\label{eq:coeff}
+\begin{aligned}
+ A_t&=-2\omega(\alpha+\rho)-4(1+\omega)\beta,
+ &B_t&=-2(2+\omega)(\alpha-\rho),\\
+ A_s&=2(U-W_0)(\alpha+\rho)+4V\beta,
+ &B_s&=2(U+W_0)(\alpha-\rho),\\
+ C_0&=2(2+\omega^2)-(\alpha+\rho)^2,
+ &J&=8\rho,\qquad K=J^2/(4C_0).
+\end{aligned}
+\end{equation}
+For example the defining intervals give $3.2<U_0<3.4$,
+$-1<U-W_0<0$, $U+W_0<-4$, $V<-3$, $\beta<-1$,
+$0<\alpha+\rho<1$ and $\alpha-\rho<-2$. These bounds give all the required signs.
 
 \paragraph{How splitting changes the stiffnesses.}
 We give this calculation because at $t=0$ it supplies the entire leading stiffness of the first two modes. Write $p_2$ for the coefficient of $s^2$ in $P$. Orient the blocks in the order $AB,BC,CW,WA$. On an adjacent edge $ij$ in block $k$, put $\ell=\sg_i-\sg_j$, $k_{ij}=k_i-k_j$ with $k_i=\pm\zeta_{\rm corner}/2$ on a half and zero on $W$. The cosine is $\sin(s\ell)$. The $s$ derivative at zero of the minimized scaled Hessian is the sum, with weights $m_i m_j/a^2$, of
@@ -167,7 +172,10 @@ Put $\tau=s+t$, $a_x=A_t t+A_s s$ and $a_y=B_t t+B_s s$. Both are comparable to 
 The term $4s^2(U_0-U_{\rm d})yz$ is covered by the $\tau |z||\xi|$ bound inside the braces. Choosing $U_{\rm d}$ in the link data instead removes this mixed term and gives the same leading barrier, since the splitting derivatives at $q_*$ use only the common endpoint value. All coefficients are analytic in a fixed neighbourhood. In particular the quadratic form is positive for small parameters, by absorbing the mixed terms into the $z^2$ term and an $O(\tau^2)$ correction on the other two coordinates.
 
 \paragraph{A lower bound for every escape path.}
-Use the change of variables
+To see the scale, try $|x|=|y|=X$. Minimizing $s^2 C_0 z^2+Jxyz$
+gives a gain of order $X^4/s^2$. Balancing it against $s^2\tau X^2$
+suggests $X$ of order $s^2\sqrt\tau$. For the lower bound we allow
+all directions and use the change of variables
 \[
  x=s^2\sqrt{a_y/K}\,u,\qquad y=s^2\sqrt{a_x/K}\,v,\qquad
  z=s^2\sqrt{a_xa_y/(KC_0)}\,w,\qquad
@@ -186,6 +194,18 @@ $p_0\le2,\ Q\le2$ contains the origin. Throughout it,
 \]
 On the boundary $F\ge1$. The exact scaled energy increment stays nonnegative inside, by uniform convergence off a small ball and positive Hessian near its stationary origin. Every path to lower energy therefore costs at least $(1-o(1))D$.
 
+\paragraph{Where nearly optimal paths must pass.}
+Consider any sequence of paths to either target with maximum energy
+increment at most $(1+o(1))D$. Each first meets the boundary of the
+compact region above at a point where $F\le 1+o(1)$. On $Q=2$ the
+cost is at least two. On $p_0=2$ equality $F=1$ requires
+$u^2=v^2=1$ and $Q=0$. By compactness, the distance of the first
+contact to the four points
+\[
+ (u,v,w,R)=(\pm1,\pm1,-uv,0)
+\]
+tends to zero, with the two signs chosen independently. This conclusion allows the closest pass to vary along the sequence.
+
 \paragraph{A path attaining the leading cost.}
 On $u=v=\lambda$, $w=-\lambda^2$, $R=0$ the limiting cost is
 $2\lambda^2-\lambda^4$. Follow this path first to a large fixed $\lambda_0$. Its maximum is $1+o(1)$ in the exact scaled energy. To continue, let
@@ -197,17 +217,17 @@ Dividing \eqref{eq:expand} by $D/a_*^2$ and then by $\lambda^4$ gives
 \]
 So the continuation stays below the starting energy.
 
-At its end $|\xi|\asymp s^2$ and the direction is in a compact subset of the octant $x,y>0$, $z<0$. Keep $r=h(\xi)$ and dilate along that direction to a small fixed radius $\delta$. Divide the energy increment by $|\xi|^3$. At the initial radius it is bounded above by a strictly negative constant since $D/\tau^2\asymp s^6$. The exact quadratic contribution decreases with radius, the cubic contribution stays fixed and the remaining terms are $O(\delta)$. The margin persists.
+At its end $|x|,|y|,|z|\asymp s^2$. The parabolic choice $w=-\lambda^2$ has brought the third rotation up to the scale of the other two. Thus the direction is in a compact subset of the octant $x,y>0$, $z<0$. Keep $r=h(\xi)$ and dilate along that direction to a small fixed radius $\delta$. Divide the energy increment by $|\xi|^3$. At the initial radius it is bounded above by a strictly negative constant since $D/\tau^2\asymp s^6$. The exact quadratic contribution decreases with radius, the cubic contribution stays fixed and the remaining terms are $O(\delta)$. The margin persists.
 
 \paragraph{Continuation to synchrony.}
-At radius $\delta$ join the direction to $(1,1,-1)/\sqrt3$ by normalizing the straight interpolation. The directions stay in a compact part of the octant. There the negative cubic dominates for small fixed $\delta$ followed by small $\tau$. Return $r$ to zero along the segment from $h$, at cost $O(s^2\delta^2)$ by the uniform Hessian bound. Now take $x=y=\theta$, $z=-\theta$ up to $\theta=\pi/2$. The four differences are $(\theta,\theta,-3\theta,\theta)$. At $s=t=0$ the energy increment is
+At radius $\delta$ join the direction to $(1,1,-1)/\sqrt3$ by normalizing the straight interpolation. The directions stay in a compact part of the octant. There the negative cubic dominates for small fixed $\delta$ followed by small $\tau$. Return $r$ to zero along the segment from $h$, at cost $O(s^2\delta^2)$ by the uniform Hessian bound. Now take $x=y=\theta$, $z=-\theta$ up to $\theta=\pi/2$. The four differences are $(\theta,\theta,-3\theta,\theta)$. This is the descent ray of \cite[Eq.~(B1)]{sharp} with reversed parameter and a cyclic relabelling. At $s=t=0$ the energy increment is
 \[
  -2a_*^2\rho_*(3\sin\theta-\sin3\theta)=-8a_*^2\rho_*\sin^3\theta.
 \]
 It is uniformly negative on $[\delta/\sqrt3,\pi/2]$. Continuity preserves this inequality. The four corner centres now coincide modulo $2\pi$, and removing the remaining $O(s)$ offsets stays near synchrony, strictly below the initial energy. This gives the matching upper bound.
 \end{proof}
 
-\section{How skewness selects the four limiting saddles}\label{sec:cayley}
+\section{The four limiting saddles and their skewness}\label{sec:cayley}
 
 \paragraph{The sign of the energy change.}
 The four changes $d_k$ in successive angular differences have mean zero.
@@ -216,8 +236,9 @@ For $\sigma>0$ their skewness is
 \[
  G_4(d)=\frac{\sum d_k^3}{4\sigma^3}=\frac{6xyz}{\sigma^3}.
 \]
-At $s=0$ the sign has an exact energetic meaning. Pairing the first two
-sines and the last two gives
+At $s=0$ we recover O'Keeffe's product \cite[Eqs.~(6)--(8)]{product}.
+His directed differences have the opposite sign. With our ordering,
+$(x_1,x_2,x_3)=(-x,y,-z)$ in his coordinates. Pairing the sines gives
 \[
  -\sum_k\sin d_k=2\sin x\,\bigl(\cos(y-z)-\cos(y+z)\bigr)
  =4\sin x\sin y\sin z.
@@ -226,6 +247,9 @@ Thus for $|x|,|y|,|z|<\pi$ the energy increment of the rigid square has
 the sign of $G_4$, including zero. On the soft plane $z=0$ this gain
 vanishes. In the split model the third rotation costs energy, but
 minimizing $w^2+2uvw$ over $w$ gives the gain $-u^2v^2$.
+The variable eliminated here is a collective rotation. The quartic
+correction in \cite[Appendix~C]{product} instead comes from deformations
+within each group at the unsplit square.
 
 \paragraph{Why there are four passes.}
 Now form $\widetilde d$ from the \emph{rescaled} rotations $u,v,w$ by
@@ -235,13 +259,14 @@ the same rule and put $p=u^2+v^2+w^2$. For $p>0$,
  \ \ge\ p-2(p/3)^{3/2}+|R|^2/2 .
 \]
 Indeed $|uvw|\le(p/3)^{3/2}$ by the arithmetic--geometric mean inequality.
-The lower bound is positive for $0<p<27/4$, so every path from the origin to negative energy crosses $p=3$.
+The lower bound is positive for $0<p<27/4$, so every path from the origin to $F<0$ crosses $p=3$.
 There the cost is at least one, attained only for $R=0$ and
 $|u|=|v|=|w|=1$ with $uvw=-1$. These are exactly the four permutations
 of $(-3,1,1,1)$ in $\widetilde d$. Each radial path through one of them
 has cost $3\lambda^2-2\lambda^3$ at scale $\lambda\ge0$, maximal at
-$\lambda=1$. Thus extremal negative skewness gives both the passes and
-their height in the limiting model.
+$\lambda=1$. The four angular minima of \cite[Section~IV]{product} therefore become
+passes at height one when the quadratic cost is restored. Their skewness
+is $-2/\sqrt3$.
 
 \paragraph{The critical surface.}
 Set $R=0$. Completing the square gives
@@ -256,6 +281,70 @@ gives $|x|,|y|\asymp s^2\sqrt\tau$ and $|z|\asymp s^2\tau$.
 Consequently $-G_4(d)\asymp\sqrt\tau$ tends to zero. The $3:1$ ratio
 holds in the limiting rescaled variables and on the chosen outer ray.
 
+\section{What skewness measures}
+
+\paragraph{An escape path and an orbit.}
+A least-height path need not follow the oscillator equations. Consider
+the unsplit example of \cite[Section~III.A]{TSS} with $8m$ oscillators.
+Within each residue class modulo four take equal phases. Each oscillator
+sees $g=2m$ neighbours in each adjacent class, so these equalities persist.
+In the time units of \cite[Eq.~(2)]{TSS}, if $D_4$ maps all four corner displacements
+to successive differences, then $\dot d=gD_4D_4^\top\cos d$ with cosine
+taken componentwise. The three sign columns in Section~\ref{sec:branch}
+have eigenvalues $2,2,4$ under $D_4D_4^\top$. Hence
+\[
+ \dot x=-2g\cos x\sin y\sin z,\qquad
+ \dot y=-2g\sin x\cos y\sin z,\qquad
+ \dot z=-4g\sin x\sin y\cos z .
+\]
+On $x=y=b$ the derivative of $\cos z-\cos^2 b$ vanishes when
+$\cos z=\cos^2 b$. Taking $z=-\arccos(\cos^2 b)$ for $0<b<\pi/2$ gives
+\[
+ \dot b=2g\cos b\sin^2 b\sqrt{1+\cos^2 b}.
+\]
+As $b$ increases to $\pi/2$ the four differences tend to
+$(\pi/2,\pi/2,-3\pi/2,\pi/2)$, giving synchrony. Since
+$1/\dot b=1/(2\sqrt2\,g b^2)+O(1)$ near zero, the time from $b_0$
+to fixed $b_1\in(0,\pi/2)$ is $1/(2\sqrt2\,g b_0)+O(1)$ as $b_0\to0$.
+This gives the inverse-displacement scale of \cite[Fig.~3]{TSS} for
+one orbit. The random-start statistic remains a separate question.
+In \cite[Fig.~5]{product} the small parameter instead measures a
+sideways displacement from an incoming orbit on the four-cycle.
+Here $z/b\to-\sqrt2$ at departure, whereas extremal negative skewness
+on this branch would require $z/b=-1$.
+
+\paragraph{The cubic term on a general network.}
+At any equilibrium $\phi$ of the cosine energy with positive edge
+weights $k_e$, orient each edge $i\to j$ so that
+$f_e=k_e\sin(\phi_j-\phi_i)\ge0$. For a perturbation $\eta$ put
+$d_e=\eta_i-\eta_j$. Equilibrium gives $\sum_e f_e d_e=0$ by collecting
+the coefficients of each $\eta_i$. Expanding the cosines gives
+\[
+ E(\phi+\eta)-E(\phi)
+ =\tfrac12\sum_e k_e\cos(\phi_j-\phi_i)d_e^2
+ +\tfrac16\sum_e f_e d_e^3+O(\|\eta\|^4).
+\]
+If $\sum_e f_e>0$, the cubic term is the third central moment of the
+edge changes under weights $f_e/\sum_e f_e$, multiplied by
+$\sum_e f_e/6$. Reversing the convention for the changes reverses
+the sign of the statistic and its coefficient together. On the rigid
+square the four flows agree and the quadratic term vanishes. In general
+a positive quadratic cost can dominate, or the cubic can vanish.
+
+Even when the quadratic term vanishes, zero skewness can hide a descent.
+Take a nearest-neighbour eight-cycle with unit weights and successive
+phases increasing by $\pi/2$. Prescribe $d=\varepsilon v$ with
+\[
+ v=(-9,-5,-1,7,8,0,0,0).
+\]
+The entries sum to zero, so they are differences of a perturbation.
+Their cubes sum to zero as well, but $\sum v_i^5=-12600$. Thus
+$-\sum_i\sin(\varepsilon v_i)=105\varepsilon^5+O(\varepsilon^7)$,
+which is negative for small $\varepsilon<0$. The third moment measures
+the cubic asymmetry. A barrier depends on the full energy along a path.
+
+\appendix
+\section{The four passes as nodes of the Segre cubic}
 One can see the four points inside the Segre cubic as well \cite{Huy}. Write $d=\widetilde d$ for this calculation. With homogenizing variable $h_0$ set
 \[
  Y=(-h_0-d_0,-h_0-d_1,-h_0-d_2,-h_0-d_3,2h_0,2h_0).
@@ -267,9 +356,11 @@ This parametrizes the linear space $\sum Y_i=0$, $Y_5=Y_6$ bijectively. Since $\
 The chart $h_0=1$ identifies the critical surface with the part $Y_5=Y_6\ne0$ of the projective six-observation zero-skewness cubic \cite{skew}. At the four passes, $Y/2$ has two final entries $+1$ and a single $+1$ among the first four. These are the four nodes where the last two signs agree, oriented to make both positive.
 
 \paragraph{What the four signs determine in a conference network.}
-The same signs determine a coupling block in the ten-oscillator model
-of \cite[Eq.~(7)]{noise}. Switch the rows of its binary-state array to
-make column five positive. On the four rows where columns five and six
+For a separate application, consider the ten oscillators of
+\cite[Eq.~(7)]{noise}. Its array has one column per binary state and
+one row per oscillator. The rows are the ten balanced sign partitions
+up to sign. Which oscillators agree between two states, and how are
+they coupled? Multiply each row by its fifth entry. On the four rows where columns five and six
 agree, the rows are exactly the vectors $Y/2$ above. Two distinct rows
 differ in two places, so their inner product is two. With $J_4$ the
 all-ones matrix, the row Gram matrix is $4I_4+2J_4$. Subtracting
@@ -283,12 +374,12 @@ The full coupling squares to $9I_{10}$, so
 \]
 On the three-dimensional space perpendicular to the constant vector,
 $MM^\top/9$ therefore has eigenvalue $8/9$. This recovers the factor
-in the restoring rates along the switching arc \cite[Section~3]{noise}.
+in the restoring rates along the switching arc \cite[Theorem~3.1]{noise}.
 The energy along the arc itself is constant.
 
 \input{disclosure}
 \clearpage
-\begin{thebibliography}{9}\raggedright
+\begin{thebibliography}{99}\raggedright
 \bibitem{TSS} A. Townsend, M. Stillman and S. H. Strogatz,
 Dense networks that do not synchronize and sparse ones that do,
 \emph{Chaos} 30 (2020), \href{https://doi.org/10.1063/5.0018322}{083142}.
@@ -296,6 +387,16 @@ Dense networks that do not synchronize and sparse ones that do,
 \href{https://arxiv.org/abs/2610.21271v2}{arXiv:2610.21271v2} (2026).
 \bibitem{sharp} K. P. O'Keeffe, The critical connectivity of Kuramoto networks is $0.6929077\ldots$,
 \href{https://arxiv.org/abs/2612.25900}{arXiv:2612.25900} (2026).
+\bibitem{WSG} D. A. Wiley, S. H. Strogatz and M. Girvan,
+The size of the sync basin, \emph{Chaos} 16 (2006),
+\href{https://doi.org/10.1063/1.2165594}{015103}.
+\bibitem{BMS} N. Berglund, G. S. Medvedev and G. Simpson,
+Metastability in the stochastic nearest-neighbor Kuramoto model of coupled phase oscillators,
+\href{https://arxiv.org/abs/2412.15136v2}{arXiv:2412.15136v2} (2025).
+\bibitem{LZ} S. Lepsveridze and S. Zhang, Graphs with connectivity $3/4-\varepsilon$ are globally synchronizing,
+\href{https://arxiv.org/abs/2608.20010v1}{arXiv:2608.20010v1} (2026).
+\bibitem{product} K. P. O'Keeffe, Below 3/4: Kuramoto networks with connectivity 0.717 are globally synchronizing,
+\href{https://arxiv.org/abs/2612.02130v1}{arXiv:2612.02130v1} (2026).
 \bibitem{PSW} D. Plaumann, R. Sinn and J. L. Wesner, Families of faces and the normal cycle of a convex semi-algebraic set,
 \href{https://arxiv.org/abs/2104.13306v1}{arXiv:2104.13306v1} (2021), Example 2.8.
 \bibitem{Huy} D. Huybrechts, \emph{The Geometry of Cubic Hypersurfaces},
@@ -303,6 +404,6 @@ Dense networks that do not synchronize and sparse ones that do,
 \bibitem{skew} T. Rudd, A K3 Period for the Density of Sample Skewness at Zero,
 \href{https://doi.org/10.5281/zenodo.25111167}{Zenodo} (2026).
 \bibitem{noise} T. Rudd, Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators,
-\href{https://doi.org/10.5281/zenodo.24986562}{Zenodo} (2026).
+\href{https://doi.org/10.5281/zenodo.25256487}{Zenodo v0.17.5} (2026).
 \end{thebibliography}
 \end{document}
