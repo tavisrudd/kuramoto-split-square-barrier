@@ -13,6 +13,7 @@
 \newcommand{\diag}{\operatorname{diag}}
 \newcommand{\sg}{\sigma}
 \setlength{\emergencystretch}{2em}
+\input{reader-annotations}
 \title{The Energy Barrier to Synchrony in a Split Square\\of Kuramoto Oscillators}
 \author{Tavis Rudd}
 \date{December 2026}
@@ -22,7 +23,7 @@
 Does reaching synchrony cost more energy than escaping a stable nonsynchronous state? We prove that the two barriers agree to leading order for O'Keeffe's path-corrected family of seven weighted clusters. Escape here means reaching any state of lower energy. Let $s>0$ be the angular splitting and $t\ge0$ the shortfall in the baseline crossed-link density from its critical value. We determine the leading term of the barrier uniformly in both parameters. It has order $s^6(s+t)^2$ as $s+t\to0$. At $t=0$ the barrier vanishes to eighth order in $s$. Allowing a third, stiffer rotation to adjust produces a negative quartic term in the energy of the two soft rotations. Every asymptotically optimal path to either target must pass near one of four limiting saddles in rescaled coordinates.
 \end{abstract}
 
-\section{The barrier to synchrony}
+\section{The barrier to synchrony}\label{sec:barrier}\ReaderFocus{thm:barrier}
 
 Four equal groups of oscillators sit a quarter turn apart. Join adjacent groups completely and leave opposite groups unconnected. Rotate one group a little. Its two neighbours pull equally in opposite directions. Even for simultaneous rotations the quadratic energy vanishes, since every link between groups has cosine zero. The first term that distinguishes the directions of motion is cubic.
 
@@ -41,14 +42,14 @@ over continuous paths from $\phi$ to $T$. Write $\Delta_-$ for the target $E<E(\
 
 Write $s$ for the angular splitting and $q$ for the baseline density of the thinned links. At the limiting value $q_*$ put $a_*=1/(7+q_*)$. The critical connectivity is $(4+2q_*)a_*=0.6929077\ldots$ \cite{OK,sharp}.
 
-\begin{theorem}\label{thm:barrier}
+\begin{theorem}[Barrier to synchrony]\label{thm:barrier}\uses{sec:branch, eq:coeff}
 Take the path-corrected branch of \cite[Table II and Appendix A]{OK} specified in Section~\ref{sec:branch}. Let $s>0$, $t=q_*-q\ge0$ and $s+t\to0$. For the positive constants in \eqref{eq:coeff},
 \[
  \Delta_-\ \sim\ \Delta_{\rm sync}\ \sim\
  D=\frac{a_*^2}{K}s^6(A_t t+A_s s)(B_t t+B_s s).
 \]
 In particular, at $q=q_*$ the leading term is $a_*^2 A_s B_s s^8/K$.
-\end{theorem}
+\end{theorem}\ReaderCites{OK}\ReaderPlate{2}\ReaderInteractive{pass}
 
 The limiting cubic vanishes on the plane of the two soft rotations. Holding the third rotation fixed would therefore lose the escape mechanism. Let it adjust instead. After rescaling, the three rotations cost
 \[
@@ -59,12 +60,12 @@ On the circle $u^2+v^2=2$ the cost is at least one. The diagonal $u=v$, with $w=
 
 The theorem concerns this weighted branch. At $t=0$ the actual minimum degree still falls short of the limiting connectivity. We do not infer a barrier for every graph of a given degree or a stochastic transition time.
 
-\paragraph{What earlier results tell us about the barrier.}
+\paragraph{What earlier results tell us about the barrier.}\label{part:earlier}
 Wiley, Strogatz and Girvan \cite{WSG} studied the sizes of the basins of twisted states on rings. A basin measures which initial conditions reach a state. A path height measures the least energy needed to leave it. For the nearest-neighbour ring, Berglund, Medvedev and Simpson \cite[Proposition~4.12 and Section~5.1]{BMS} identify the intervening saddles and compute barriers between twists. Their condition $1\le |q_{\rm twist}|<n/4$ excludes the quarter-turn state on four sites.
 
 For the unsplit square, Lepsveridze and Zhang \cite[Lemma~11]{LZ} lower the energy by rotating two adjacent groups in opposite directions. O'Keeffe \cite[Eq.~(8) and Fig.~4]{product} gives the exact product of three sines and the four minimizing directions of its cubic part on the unit sphere. His later argument \cite[Appendix~G]{sharp} treats disconnected pieces within groups at exactly coincident phases. In our problem the phases within a split corner differ by a small positive angle. The remark after Lemma~3 in \cite[Appendix~A]{OK} gives the order of the two weakest stiffnesses even at the endpoint. We use their coefficients to locate the positive barrier and show that no larger leading cost intervenes on the way to synchrony.
 
-\section{The split square and the two soft rotations}\label{sec:branch}
+\section{The split square and the two soft rotations}\label{sec:branch}\ReaderPlate{1}\ReaderInteractive{split}
 
 The two pairs $(A_t,A_s)$ and $(B_t,B_s)$ measure how the two soft rotations stiffen with $t$ and $s$. The third rotation has coefficient $C_0$, and $J$ measures its cubic coupling to the other two. Put $\rho=1+q$, $a=1/(7+q)$ and use a star for evaluation at $q=q_*$. Following \cite[Eq.~(10)]{OK}, take the solution $0.650<q_*<0.651$, $1.398<\omega<1.399$ of
 \[
@@ -98,7 +99,7 @@ Reflect these entries by interchanging $A,C$ and reversing all half signs to get
 \]
 to make the phase gradient zero. To see why this works, the constant and linear terms of the gradient vanish by \cite[Appendix A, (I1)--(I2)]{OK}. In the mass-weighted balance equations each adjustable edge gives a column of the path incidence matrix multiplied by $m_i m_j\sin(\phi_i-\phi_j)$. These factors stay away from zero. The columns span the sum-zero space, so the correction is unique and jointly analytic of order $s^2$. The complete adjacent links have strictly negative first derivatives by the displayed formulas. All densities are therefore admissible for small $s,t$.
 
-\paragraph{Rotations and breathing.}
+\paragraph{Rotations and breathing.}\label{part:rotations}
 Fix $W$. Displace the two halves at corner $i$ by $\eta_i\pm r_i/2$, where $r_i$ measures the change in their separation. Put
 \begin{align*}
  d&=(\eta_A-\eta_B,\eta_B-\eta_C,\eta_C,-\eta_A)\\
@@ -123,7 +124,7 @@ The ordered sum in \cite[Eq.~(7c)]{OK} is twice our Hessian form. Minimize in $\
 \]
 The sole mixed term is $4(U_0-U_{\rm d})yz$. Indeed the first two squared differences contribute $2U_0 yz$ after division by two, the last two contribute $-2(P_0-U_0)yz$, and the subtraction of $|b(d)|^2/2$ contributes $-2(\alpha^2-\rho^2)yz$. Thus the mixed term is $O(t)|yz|$ in magnitude. The first two diagonal entries vanish at $q_*$ by its defining equations. Their $t$ derivatives are $A_t,B_t$.
 
-\paragraph{Constants.}
+\paragraph{Constants.}\label{part:constants}
 In the following display evaluate all right sides at $q_*$, with
 $U=-\omega(\omega^2-1)+\omega U_0/2-2\kappa$,
 $V=U_0/2-2\omega\kappa$ and $W_0=\omega-2\kappa$.
@@ -141,7 +142,7 @@ For example the defining intervals give $3.2<U_0<3.4$,
 $-1<U-W_0<0$, $U+W_0<-4$, $V<-3$, $\beta<-1$,
 $0<\alpha+\rho<1$ and $\alpha-\rho<-2$. These bounds give all the required signs.
 
-\paragraph{How splitting changes the stiffnesses.}
+\paragraph{How splitting changes the stiffnesses.}\label{part:stiffness}
 We give this calculation because at $t=0$ it supplies the entire leading stiffness of the first two modes. Write $p_2$ for the coefficient of $s^2$ in $P$. Orient the blocks in the order $AB,BC,CW,WA$. On an adjacent edge $ij$ in block $k$, put $\ell=\sg_i-\sg_j$, $k_{ij}=k_i-k_j$ with $k_i=\pm\zeta_{\rm corner}/2$ on a half and zero on $W$. The cosine is $\sin(s\ell)$. The $s$ derivative at zero of the minimized scaled Hessian is the sum, with weights $m_i m_j/a^2$, of
 \[
  (p_2\ell-p\ell^3/6)d_k^2+2p'\ell d_k k_{ij}+p\ell k_{ij}^2
@@ -160,7 +161,7 @@ $[-(\omega-1)g+(\omega+1)j]/2$ to the coefficient of $\zeta_A$.
 Multiply the sums by $d_k$ and insert $b(d)$ with $z=0$.
 The result is $A_s x^2+B_s y^2$ after the Taylor factor $1/2$ cancels the factor two. This calculation uses no mirror symmetry of the corrected family.
 
-\section{Matching lower and upper bounds on the barrier}\label{sec:pass}
+\section{Matching lower and upper bounds on the barrier}\label{sec:pass}\ReaderPartOf{thm:barrier}\ReaderPlate{3}\ReaderInteractive{pass}
 
 \begin{proof}[Proof of Theorem~\ref{thm:barrier}]
 Put $\tau=s+t$, $a_x=A_t t+A_s s$ and $a_y=B_t t+B_s s$. Both are comparable to $\tau$. In the square limit each adjacent pair of corners carries mass $2a^2\rho$. Its energy change is $-2a^2\rho\sin d_k$. Since $\sum d_k=0$ and $\sum d_k^3=24xyz$, the cubic in $L$ at the endpoint is $a_*^2Jxyz$. Combining this with the Hessian calculation gives
@@ -171,7 +172,7 @@ Put $\tau=s+t$, $a_x=A_t t+A_s s$ and $a_y=B_t t+B_s s$. Both are comparable to 
 \end{align}
 The term $4s^2(U_0-U_{\rm d})yz$ is covered by the $\tau |z||\xi|$ bound inside the braces. Choosing $U_{\rm d}$ in the link data instead removes this mixed term and gives the same leading barrier, since the splitting derivatives at $q_*$ use only the common endpoint value. All coefficients are analytic in a fixed neighbourhood. In particular the quadratic form is positive for small parameters, by absorbing the mixed terms into the $z^2$ term and an $O(\tau^2)$ correction on the other two coordinates.
 
-\paragraph{A lower bound for every escape path.}
+\paragraph{A lower bound for every escape path.}\label{part:lower}
 To see the scale, try $|x|=|y|=X$. Minimizing $s^2 C_0 z^2+Jxyz$
 gives a gain of order $X^4/s^2$. Balancing it against $s^2\tau X^2$
 suggests $X$ of order $s^2\sqrt\tau$. For the lower bound we allow
@@ -194,7 +195,7 @@ $p_0\le2,\ Q\le2$ contains the origin. Throughout it,
 \]
 On the boundary $F\ge1$. The exact scaled energy increment stays nonnegative inside, by uniform convergence off a small ball and positive Hessian near its stationary origin. Every path to lower energy therefore costs at least $(1-o(1))D$.
 
-\paragraph{Where nearly optimal paths must pass.}
+\paragraph{Where nearly optimal paths must pass.}\label{part:contact}
 Consider any sequence of paths to either target with maximum energy
 increment at most $(1+o(1))D$. Each first meets the boundary of the
 compact region above at a point where $F\le 1+o(1)$. On $Q=2$ the
@@ -206,7 +207,7 @@ contact to the four points
 \]
 tends to zero, with the two signs chosen independently. This conclusion allows the closest pass to vary along the sequence.
 
-\paragraph{A path attaining the leading cost.}
+\paragraph{A path attaining the leading cost.}\label{part:path}
 On $u=v=\lambda$, $w=-\lambda^2$, $R=0$ the limiting cost is
 $2\lambda^2-\lambda^4$. Follow this path first to a large fixed $\lambda_0$. Its maximum is $1+o(1)$ in the exact scaled energy. To continue, let
 $\lambda_0\le\lambda\le\tau^{-1/2}$. Here $|\xi|=O(s^2\sqrt\tau\,\lambda)$.
@@ -219,17 +220,17 @@ So the continuation stays below the starting energy.
 
 At its end $|x|,|y|,|z|\asymp s^2$. The parabolic choice $w=-\lambda^2$ has brought the third rotation up to the scale of the other two. Thus the direction is in a compact subset of the octant $x,y>0$, $z<0$. Keep $r=h(\xi)$ and dilate along that direction to a small fixed radius $\delta$. Divide the energy increment by $|\xi|^3$. At the initial radius it is bounded above by a strictly negative constant since $D/\tau^2\asymp s^6$. The exact quadratic contribution decreases with radius, the cubic contribution stays fixed and the remaining terms are $O(\delta)$. The margin persists.
 
-\paragraph{Continuation to synchrony.}
+\paragraph{Continuation to synchrony.}\label{part:continuation}\ReaderPlate{5}\ReaderInteractive{sync}
 At radius $\delta$ join the direction to $(1,1,-1)/\sqrt3$ by normalizing the straight interpolation. The directions stay in a compact part of the octant. There the negative cubic dominates for small fixed $\delta$ followed by small $\tau$. Return $r$ to zero along the segment from $h$, at cost $O(s^2\delta^2)$ by the uniform Hessian bound. Now take $x=y=\theta$, $z=-\theta$ up to $\theta=\pi/2$. The four differences are $(\theta,\theta,-3\theta,\theta)$. This is the descent ray of \cite[Eq.~(B1)]{sharp} with reversed parameter and a cyclic relabelling. At $s=t=0$ the energy increment is
 \[
  -2a_*^2\rho_*(3\sin\theta-\sin3\theta)=-8a_*^2\rho_*\sin^3\theta.
 \]
-It is uniformly negative on $[\delta/\sqrt3,\pi/2]$. Continuity preserves this inequality. The four corner centres now coincide modulo $2\pi$, and removing the remaining $O(s)$ offsets stays near synchrony, strictly below the initial energy. This gives the matching upper bound.
+It is uniformly negative on $[\delta/\sqrt3,\pi/2]$. Continuity preserves this inequality. The four corner centres now coincide modulo $2\pi$, and removing the remaining $O(s)$ offsets stays near synchrony, strictly below the initial energy. This gives the matching upper bound.\proves{thm:barrier}\uses{sec:branch, part:rotations, eq:coeff, part:stiffness, part:lower, part:path, part:continuation}\ReaderCites{sharp}
 \end{proof}
 
-\section{The four limiting saddles and their skewness}\label{sec:cayley}
+\section{The four limiting saddles and their skewness}\label{sec:cayley}\ReaderPlate{4}\ReaderInteractive{cayley}
 
-\paragraph{The sign of the energy change.}
+\paragraph{The sign of the energy change.}\label{part:sign}
 The four changes $d_k$ in successive angular differences have mean zero.
 Write $\sigma^2=\tfrac14\sum d_k^2=x^2+y^2+z^2$.
 For $\sigma>0$ their skewness is
@@ -251,7 +252,7 @@ The variable eliminated here is a collective rotation. The quartic
 correction in \cite[Appendix~C]{product} instead comes from deformations
 within each group at the unsplit square.
 
-\paragraph{Why there are four passes.}
+\paragraph{Why there are four passes.}\label{part:passes}
 Now form $\widetilde d$ from the \emph{rescaled} rotations $u,v,w$ by
 the same rule and put $p=u^2+v^2+w^2$. For $p>0$,
 \[
@@ -268,7 +269,7 @@ $\lambda=1$. The four angular minima of \cite[Section~IV]{product} therefore bec
 passes at height one when the quadratic cost is restored. Their skewness
 is $-2/\sqrt3$.
 
-\paragraph{The critical surface.}
+\paragraph{The critical surface.}\label{part:surface}
 Set $R=0$. Completing the square gives
 \[
  1-F=(1-u^2)(1-v^2)-(w+uv)^2
@@ -281,9 +282,9 @@ gives $|x|,|y|\asymp s^2\sqrt\tau$ and $|z|\asymp s^2\tau$.
 Consequently $-G_4(d)\asymp\sqrt\tau$ tends to zero. The $3:1$ ratio
 holds in the limiting rescaled variables and on the chosen outer ray.
 
-\section{What skewness measures}
+\section{What skewness measures}\label{sec:skewness}\ReaderInteractive{orbit}
 
-\paragraph{An escape path and an orbit.}
+\paragraph{An escape path and an orbit.}\label{part:orbit}
 A least-height path need not follow the oscillator equations. Consider
 the unsplit example of \cite[Section~III.A]{TSS} with $8m$ oscillators.
 Within each residue class modulo four take equal phases. Each oscillator
@@ -313,7 +314,7 @@ sideways displacement from an incoming orbit on the four-cycle.
 Here $z/b\to-\sqrt2$ at departure, whereas extremal negative skewness
 on this branch would require $z/b=-1$.
 
-\paragraph{The cubic term on a general network.}
+\paragraph{The cubic term on a general network.}\label{part:general}
 At any equilibrium $\phi$ of the cosine energy with positive edge
 weights $k_e$, orient each edge $i\to j$ so that
 $f_e=k_e\sin(\phi_j-\phi_i)\ge0$. For a perturbation $\eta$ put
@@ -344,7 +345,7 @@ which is negative for small $\varepsilon<0$. The third moment measures
 the cubic asymmetry. A barrier depends on the full energy along a path.
 
 \appendix
-\section{The four passes as nodes of the Segre cubic}
+\section{The four passes as nodes of the Segre cubic}\label{sec:appendix}\ReaderFormerly{part:segre}\ReaderPlate{4}\ReaderInteractive{cayley}
 One can see the four points inside the Segre cubic as well \cite{Huy}. Write $d=\widetilde d$ for this calculation. With homogenizing variable $h_0$ set
 \[
  Y=(-h_0-d_0,-h_0-d_1,-h_0-d_2,-h_0-d_3,2h_0,2h_0).
@@ -355,7 +356,7 @@ This parametrizes the linear space $\sum Y_i=0$, $Y_5=Y_6$ bijectively. Since $\
 \]
 The chart $h_0=1$ identifies the critical surface with the part $Y_5=Y_6\ne0$ of the projective six-observation zero-skewness cubic \cite{skew}. At the four passes, $Y/2$ has two final entries $+1$ and a single $+1$ among the first four. These are the four nodes where the last two signs agree, oriented to make both positive.
 
-\paragraph{What the four signs determine in a conference network.}
+\paragraph{What the four signs determine in a conference network.}\label{part:conference}
 For a separate application, consider the ten oscillators of
 \cite[Eq.~(7)]{noise}. Its array has one column per binary state and
 one row per oscillator. The rows are the ten balanced sign partitions

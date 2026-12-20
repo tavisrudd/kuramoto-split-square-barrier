@@ -1,13 +1,13 @@
 % paper-start
 \ReaderSymbol{paper-start}{s}
   {Angular splitting}{Angle in radians}
-  {The two halves of corners $A,C$ move by $\pm s$ and those of $B$ by $\pm\omega s$.}
-  {Take $s>0$ with $s+t\to0$. The unsplit square has $s=0$.}
+  {The two halves of corners $A,C$ move by $\pm s$ and those of $B$ by $\pm\omega s$. The barrier limit takes $s>0$ and $s+t\to0$. The unsplit square has $s=0$.}
+  {}
   {sec:branch}
 \ReaderSymbol{paper-start}{t}
   {Density deficit}{Nonnegative real number}
   {$t=q_*-q$ measures how far the baseline crossed links fall short of their limiting density.}
-  {At $t=0$ the links still change with $s$. The barrier then has order $s^8$.}
+  {}
   {sec:barrier}
 
 % sec:barrier
@@ -16,138 +16,138 @@
 \ReaderSymbol{sec:barrier}{\varepsilon}
   {Initial perturbation size}{Positive displacement scale}
   {In the eight-oscillator simulations the initial phases depart from the unsplit square by a perturbation of size $\varepsilon$.}
-  {The reported escape time scales as $1/\varepsilon$. Section 5 computes a time for one orbit, leaving the random-start statistic open.}
+  {}
   {sec:barrier}
 \ReaderSymbol{sec:barrier}{q_{\rm twist}}
   {Twist number}{Integer winding number}
   {On a nearest-neighbour ring with $n$ sites the phase advances by $2\pi q_{\rm twist}/n$ per step.}
-  {The cited barrier result requires $1\leq |q_{\rm twist}|<n/4$. A quarter turn on four sites lies at the excluded endpoint.}
+  {}
   {part:earlier}
 \ReaderSymbol{sec:barrier}{n}
   {Ring size}{Positive integer}
-  {The ring in the comparison result has $n$ sites.}
-  {For $n=4$ a single winding gives a phase step of $\pi/2$.}
+  {The number of sites in the nearest-neighbour ring. The cited saddle result uses $1\le |q_{\rm twist}|<n/4$.}
+  {}
   {part:earlier}
 \ReaderSymbol{sec:barrier}{E}
   {Phase energy}{Real function of seven angles}
   {$E(\theta)=-\sum_{i<j}m_i m_j P_{ij}\cos(\theta_i-\theta_j)$.}
-  {A common rotation leaves the energy unchanged. All heights are measured from $E(\phi)$.}
+  {}
   {sec:barrier}
 \ReaderSymbol{sec:barrier}{\theta}
   {Phase configuration}{Seven angles modulo common rotation}
   {Each $\theta_i$ is the phase of one cluster. Only differences enter the energy.}
-  {All seven phases may move along an escape path.}
+  {}
   {sec:barrier}
 \ReaderAlias{sec:barrier}{\theta}{\theta_i,\theta_j}
 \ReaderSymbol{sec:barrier}{m_i}
   {Cluster mass}{Positive weight}
-  {Each of the six halves has mass $a$. The unsplit corner has mass $a\rho$.}
-  {The masses sum to $6a+a\rho=1$.}
+  {The mass of cluster $i$. Each of the six halves has mass $a$, and the unsplit corner has mass $a\rho$, so the masses sum to one.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:barrier}{m_i}{m_j}
 \ReaderSymbol{sec:barrier}{P_{ij}}
   {Link density}{Symmetric array}
-  {The interaction between clusters $i,j$ has weight $m_i m_jP_{ij}$.}
-  {Densities lie in $[0,1]$. Within a corner they equal one and between opposite corners they vanish.}
+  {The symmetric link density in $[0,1]$ between clusters $i,j$. The energy weight is $m_i m_jP_{ij}$.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:barrier}{P_{ij}}{P}
 \ReaderSymbol{sec:barrier}{\phi}
   {Split state}{Stationary phase configuration}
-  {Add $s\sigma_i$ to the angle of the corner containing cluster $i$.}
-  {Correcting six link densities makes the gradient vanish exactly on this branch.}
+  {The seven phases of the split state, modulo common rotation. Add $s\sg_i$ to the angle of the corner containing cluster $i$.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:barrier}{\phi}{\phi_i,\phi_j}
 \ReaderSymbol{sec:barrier}{T}
   {Target}{Set of phase configurations}
-  {The endpoint of the path must lie in $T$.}
-  {The two targets here are lower energy and synchrony.}
+  {The set of phase configurations that are allowed as endpoints of a path from $\phi$.}
+  {}
   {sec:barrier}
 \ReaderSymbol{sec:barrier}{\gamma}
   {Escape path}{Continuous curve}
-  {$\gamma(0)=\phi$ and $\gamma(1)\in T$.}
-  {The barrier takes the infimum of the peak excess energy over all such curves.}
+  {A continuous path of phase configurations modulo common rotation, with $\gamma(0)=\phi$ and $\gamma(1)\in T$.}
+  {}
   {sec:barrier}
 \ReaderSymbol{sec:barrier}{b}
   {Path parameter}{Real number in $[0,1]$}
-  {$\gamma(b)$ follows a path from the split state to the target.}
-  {Only the maximum height matters. The speed plays no role.}
+  {The path parameter $b\in[0,1]$ in $\gamma(b)$.}
+  {}
   {sec:barrier}
 \ReaderSymbol{sec:barrier}{\Delta(T)}
   {Path height}{Nonnegative energy}
   {The least possible peak of $E(\gamma(b))-E(\phi)$ along paths reaching $T$, interpreted as an infimum.}
-  {The path starts at zero excess energy.}
+  {}
   {sec:barrier}
 \ReaderAlias{sec:barrier}{\Delta(T)}{\Delta}
 \ReaderSymbol{sec:barrier}{\Delta_-}
   {Barrier to lower energy}{Path height}
-  {The path must reach a state with $E<E(\phi)$.}
-  {Every path to synchrony reaches this target, so $\Delta_-\le\Delta_{\rm sync}$.}
+  {The infimum of peak energy increments over continuous paths from $\phi$ to configurations with $E<E(\phi)$.}
+  {}
   {sec:barrier}
 \ReaderSymbol{sec:barrier}{\Delta_{\rm sync}}
   {Barrier to synchrony}{Path height}
-  {The target has all seven phases equal modulo $2\pi$.}
-  {Its leading cost agrees with $\Delta_-$ on the corrected branch.}
-  {thm:barrier}
+  {The infimum of peak energy increments over continuous paths from $\phi$ to configurations with all seven phases equal modulo $2\pi$.}
+  {}
+  {sec:barrier}
 \ReaderSymbol{sec:barrier}{q}
   {Baseline crossed-link density}{Real parameter}
   {At order zero the unlike halves on $AB$ and $BC$ interact with density $q$.}
-  {Approach $q_*$ from below or take $q=q_*$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:barrier}{q_*}
   {Critical baseline density}{Root in $(0.650,0.651)$}
-  {Together with $\omega$ this solves the two branch equations. Two leading rotational stiffnesses vanish here.}
-  {The limiting connectivity is $(4+2q_*)a_*$.}
+  {The endpoint density $0.650<q_*<0.651$ of the branch, determined jointly with $\omega$ by the two equations for the vanishing soft stiffnesses.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:barrier}{a_*}
   {Limiting half mass}{Positive weight}
   {$a_*=1/(7+q_*)$ is the mass of a single half at the endpoint.}
-  {Energy increments carry a factor $a_*^2$.}
+  {}
   {sec:barrier}
 \ReaderSymbol{sec:barrier}{D}
   {Leading barrier}{Positive energy scale}
   {$D=(a_*^2/K)s^6(A_t t+A_s s)(B_t t+B_s s)$.}
-  {Both barrier heights divided by $D$ tend to one as $s+t\to0$.}
+  {}
   {thm:barrier}
 \ReaderSymbol{sec:barrier}{A_t}
   {Density contribution to the first stiffness}{Positive coefficient}
   {$A_t=-2\omega(\alpha+\rho)-4(1+\omega)\beta$ at $q_*$.}
-  {The $x$ mode gains $A_t t$ in its scaled quadratic coefficient.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:barrier}{A_s}
   {Splitting contribution to the first stiffness}{Positive coefficient}
   {$A_s=2(U-W_0)(\alpha+\rho)+4V\beta$ at $q_*$.}
-  {At $t=0$ the entire leading $x$ stiffness comes from splitting.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:barrier}{B_t}
   {Density contribution to the second stiffness}{Positive coefficient}
   {$B_t=-2(2+\omega)(\alpha-\rho)$ at $q_*$.}
-  {The $y$ mode gains $B_t t$ in its scaled quadratic coefficient.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:barrier}{B_s}
   {Splitting contribution to the second stiffness}{Positive coefficient}
   {$B_s=2(U+W_0)(\alpha-\rho)$ at $q_*$.}
-  {At $t=0$ the entire leading $y$ stiffness comes from splitting.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:barrier}{K}
   {Effective quartic coefficient}{Positive constant}
   {$K=J^2/(4C_0)$ combines the cubic coupling with the third stiffness.}
-  {Minimizing $s^2C_0 z^2+Jxyz$ in $z$ gives $-Kx^2y^2/s^2$.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:barrier}{u}
   {First scaled rotation}{Dimensionless coordinate}
   {$x=s^2\sqrt{a_y/K}\,u$ uses the stiffness of the other soft mode.}
-  {The limiting saddles have $u=\pm1$ and $uvw=-1$.}
-  {sec:pass}
+  {}
+  {part:lower}
 \ReaderSymbol{sec:barrier}{v}
   {Second scaled rotation}{Dimensionless coordinate}
   {$y=s^2\sqrt{a_x/K}\,v$ uses the stiffness of the other soft mode.}
-  {The limiting saddles have $v=\pm1$ and $uvw=-1$.}
-  {sec:pass}
+  {}
+  {part:lower}
 \ReaderSymbol{sec:barrier}{w}
   {Third scaled rotation}{Dimensionless coordinate}
   {$z=s^2\sqrt{a_xa_y/(KC_0)}\,w$.}
-  {At fixed $u,v$ the limiting potential is smallest at $w=-uv$.}
-  {sec:pass}
+  {}
+  {part:lower}
 
 % sec:branch
 \ReaderUse{sec:branch}{paper-start}{s}
@@ -165,210 +165,210 @@
 \ReaderSymbol{sec:branch}{C_0}
   {Third rotational stiffness}{Positive coefficient}
   {$C_0=2(2+\omega^2)-(\alpha+\rho)^2$ at $q_*$.}
-  {The $z^2$ term retains a positive coefficient after division by $a_*^2s^2$.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:branch}{J}
   {Cubic coupling}{Positive coefficient}
   {$J=8\rho_*$ multiplies $xyz$ in the limiting expansion of $L/a_*^2$.}
-  {It comes from the identity $\sum d_k^3=24xyz$.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:branch}{\rho}
   {Relative mass of the unsplit corner}{Positive ratio}
   {$\rho=1+q$ gives $W$ mass $a\rho$.}
-  {At the endpoint $\rho_*=1+q_*$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{a}
   {Mass of one half}{Positive weight}
   {$a=1/(7+q)$ normalizes the six halves and the unsplit corner.}
-  {The mass of $W$ is $a(1+q)$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{\omega}
   {Middle splitting factor}{Root in $(1.398,1.399)$}
-  {The halves at $B$ separate by $2\omega s$ while those at $A,C$ separate by $2s$.}
-  {Solve for $\omega$ with $q_*$ and hold it fixed as $q$ varies.}
+  {The solution $1.398<\omega<1.399$ of the two branch equations together with $q_*$. It stays fixed as $q$ varies. The halves of $B$ have separation $2\omega s$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{A}
   {First corner}{Two clusters}
   {The two phases are $-s$ and $s$ at the split state.}
-  {Each half has mass $a$. The opposite corner is $C$.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:branch}{A}{A_-,A_+}
 \ReaderSymbol{sec:branch}{B}
   {Second corner}{Two clusters}
   {The two phases are $\pi/2\pm\omega s$ at the split state.}
-  {Each half has mass $a$. The opposite corner is $W$.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:branch}{B}{B_-,B_+}
 \ReaderSymbol{sec:branch}{C}
   {Third corner}{Two clusters}
   {The two phases are $\pi\pm s$ at the split state.}
-  {Each half has mass $a$. Reflection exchanges $A,C$ and reverses half signs.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:branch}{C}{C_-,C_+}
 \ReaderSymbol{sec:branch}{W}
   {Unsplit corner}{Single cluster}
   {The phase at $W$ is $3\pi/2$ and the mass is $a\rho$.}
-  {Fixing $W$ removes the common rotation.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{\sg}
   {Angular offsets}{Seven real coefficients}
-  {$\sigma=(-1,1,-\omega,\omega,-1,1,0)$ in corner order, minus before plus.}
-  {The physical offsets are $s\sigma_i$.}
+  {The splitting vector $\sg=(-1,1,-\omega,\omega,-1,1,0)$ in the order $A_-,A_+,B_-,B_+,C_-,C_+,W$. The angular offset of cluster $i$ is $s\sg_i$.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:branch}{\sg}{\sg_i,\sg_j,\sigma,\sigma_i,\sigma_j}
 \ReaderSymbol{sec:branch}{p}
   {Baseline adjacent density}{Edge coefficient}
   {The constant term of $P$ is $q$ for unlike halves on $AB,BC$ and one on the other adjacent edges.}
-  {This is the value at $s=0$ with $q$ fixed.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{p'}
   {Linear link adjustment}{Array of first derivatives}
   {The coefficient of $s$ in $P$. The $AB$ and $AW$ blocks determine the others by reflection.}
-  {The path correction begins at second order and preserves these derivatives.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:branch}{p'}{p'_{AB},p'_{AW}}
 \ReaderSymbol{sec:branch}{p_2}
   {Quadratic link adjustment}{Edge coefficient}
   {The coefficient of $s^2$ in the density $P$ comes from the correction on the six-edge path.}
-  {Swapping all halves preserves this coefficient, so its contributions to the stiffness derivative cancel.}
-  {sec:branch}
+  {}
+  {part:stiffness}
 \ReaderSymbol{sec:branch}{\alpha}
   {Outer breathing coefficient}{Real function of density}
   {$\alpha=\omega-1-q(1+\omega)$ couples the outer halves to $d_0,d_1$.}
-  {At the endpoint $0<\alpha+\rho<1$ and $\alpha-\rho<-2$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{\beta}
   {Middle breathing coefficient}{Real function of density}
   {$\beta=1-\omega-q(1+\omega)$ multiplies $d_0+d_1$ in the minimizing middle displacement.}
-  {At the endpoint $\beta<-1$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{U_{\rm d}}
   {Diagonalizing value}{Real function of density}
   {$U_{\rm d}=2+\omega^2+(\alpha^2-\rho^2)/2$.}
-  {The reduced quadratic energy has mixed term $4(U_0-U_{\rm d})yz$. It vanishes at $q_*$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{U_0}
   {Link parameter}{Real function of density}
   {$U_0=U_{\rm d}+\tfrac12((1+q)^2\omega^2-q^2-6q-1)$.}
-  {At $q_*$ this equals $U_{\rm d}$. With $\omega$ fixed, the difference is $O(t)$ along the branch.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{g}
   {First link adjustment}{Real number}
   {$g=\omega(\omega+1)-U_0/2$ adjusts the minus row on $AB$.}
-  {The actual derivative on $A_-B_-$ is $g-\kappa$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{j}
   {Second link adjustment}{Real number}
   {$j=U_0/2-\omega(\omega-1)$ adjusts the plus row on $AB$.}
-  {The actual derivative on $A_+B_-$ is $j-\kappa$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{\kappa}
   {Uniform thinning factor}{Fixed constant}
   {$\kappa=19/10$ is subtracted from each entry of the initial $AB$ adjustment.}
-  {It also enters the $AW$ adjustment and the two reflected blocks.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{U}
   {Outer block coefficient}{Real constant}
   {$U=-\omega(\omega^2-1)+\omega U_0/2-2\kappa$.}
-  {Weights $\zeta_A$ on $AB$ and $\zeta_C$ on $BC$ at the endpoint.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:branch}{V}
   {Middle block coefficient}{Real constant}
   {$V=U_0/2-2\omega\kappa$ multiplies $\zeta_B$ on both adjacent blocks.}
-  {Evaluated at $q_*$ for the stiffness calculation.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:branch}{W_0}
   {Unsplit block coefficient}{Real constant}
   {$W_0=\omega-2\kappa$ weights the breathing term on $CW$ and $WA$.}
-  {It enters $A_s$ through $U-W_0$ and $B_s$ through $U+W_0$.}
+  {}
   {eq:coeff}
 \ReaderSymbol{sec:branch}{\eta_i}
   {Corner rotation}{Angle in radians}
-  {The mean displacement of the two halves of corner $i$ is $\eta_i$.}
-  {The unsplit corner stays fixed.}
-  {sec:branch}
+  {The mean displacement of the two halves of corner $i$, for $i=A,B,C$ with $W$ fixed.}
+  {}
+  {part:rotations}
 \ReaderAlias{sec:branch}{\eta_i}{\eta_A,\eta_B,\eta_C}
 \ReaderSymbol{sec:branch}{r}
   {Breathing displacement}{Three angles indexed by corner}
-  {$r_i$ is the change in separation of the halves at $i$. Their displacements are $\eta_i\pm r_i/2$.}
-  {The minimizing vector at fixed rotation is $h(\xi)$.}
-  {sec:branch}
+  {The breathing vector $(r_A,r_B,r_C)$. The two halves at corner $i$ are displaced by $\eta_i-r_i/2$ and $\eta_i+r_i/2$, so $r_i$ is the signed change in their separation.}
+  {}
+  {part:rotations}
 \ReaderAlias{sec:branch}{r}{r_i}
 \ReaderSymbol{sec:branch}{d}
   {Physical corner differences}{Four angles summing to zero}
   {$d=(\eta_A-\eta_B,\eta_B-\eta_C,\eta_C,-\eta_A)$ follows the oriented square.}
-  {In rotation coordinates $\sum d_k^3=24xyz$.}
-  {sec:branch}
+  {}
+  {part:rotations}
 \ReaderAlias{sec:branch}{d}{d_0,d_1,d_2,d_3,d_k}
 \ReaderSymbol{sec:branch}{\xi}
   {Rotation coordinates}{Vector in $\mathbb R^3$}
   {$\xi=(x,y,z)$ determines all four corner differences with $W$ fixed.}
-  {The origin is the split state when $r=0$.}
-  {sec:branch}
+  {}
+  {part:rotations}
 \ReaderSymbol{sec:branch}{x}
   {First soft rotation}{Physical angle coordinate}
   {$x=(d_0+d_1)/2$ in physical corner differences.}
-  {At the saddle scale $x=s^2\sqrt{a_y/K}\,u$.}
-  {sec:branch}
+  {}
+  {part:rotations}
 \ReaderSymbol{sec:branch}{y}
   {Second soft rotation}{Physical angle coordinate}
   {$y=(d_0+d_3)/2$ in physical corner differences.}
-  {At the saddle scale $y=s^2\sqrt{a_x/K}\,v$.}
-  {sec:branch}
+  {}
+  {part:rotations}
 \ReaderSymbol{sec:branch}{z}
   {Third rotation}{Physical angle coordinate}
   {$z=(d_0+d_2)/2$ in physical corner differences.}
-  {Its scale $s^2\sqrt{a_xa_y/(KC_0)}$ is smaller than the soft scales by order $\sqrt{s+t}$.}
-  {sec:branch}
+  {}
+  {part:rotations}
 \ReaderSymbol{sec:branch}{h}
   {Optimal breathing}{Analytic vector function}
-  {$r=h(\xi)$ locally minimizes the energy when the rotation $\xi$ is held fixed.}
-  {$h(0)=0$ and $h(\xi)=O(s\lVert\xi\rVert)$.}
-  {sec:branch}
+  {The unique nearby minimizing breathing displacement $r=h(\xi)$ for fixed small $\xi$, with analytic dependence on $\xi,s,t$ in the local chart.}
+  {}
+  {part:rotations}
 \ReaderAlias{sec:branch}{h}{h(\xi)}
 \ReaderSymbol{sec:branch}{L}
   {Reduced energy increment}{Real function of three rotations}
-  {The excess over $E(\phi)$ after setting $r=h(\xi)$.}
-  {The local expansion contains the cubic term $a_*^2Jxyz$.}
-  {sec:branch}
+  {The local energy increment $E-E(\phi)$ at rotation $\xi$, evaluated at the minimizing breathing displacement $r=h(\xi)$.}
+  {}
+  {part:rotations}
 \ReaderAlias{sec:branch}{L}{L(\xi)}
 \ReaderSymbol{sec:branch}{I}
   {Identity matrix}{Three by three matrix}
   {The identity acts on the three breathing coordinates.}
-  {At zero splitting the breathing Hessian at the origin is $a^2 I$.}
-  {sec:branch}
+  {}
+  {part:rotations}
 \ReaderSymbol{sec:branch}{\zeta}
   {Scaled breathing variation}{Three real coordinates}
   {Set $r=s\zeta$ before dividing the Hessian form by $a^2s^2$.}
-  {The limiting quadratic form is minimized at $\zeta=b(d)$.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:branch}{\zeta}{\zeta_A,\zeta_B,\zeta_C,\zeta_{\rm corner}}
 \ReaderSymbol{sec:branch}{b(d)}
   {Optimal Hessian variation}{Linear function of the four differences}
-  {$b(d)=(\alpha d_0-\rho d_3,\beta(d_0+d_1),\alpha d_1-\rho d_2)$.}
-  {This minimizes the limiting Hessian in $\zeta$.}
+  {The minimizing $\zeta$ in the limiting scaled Hessian, given by $b(d)=(\alpha d_0-\rho d_3,\beta(d_0+d_1),\alpha d_1-\rho d_2)$.}
+  {}
   {sec:branch}
 \ReaderAlias{sec:branch}{b(d)}{b}
 \ReaderSymbol{sec:branch}{P_0}
   {Common quadratic term}{Scalar constant}
   {$P_0=2(2+\omega^2)$ is the common first term in all three reduced coefficients.}
-  {Subtracting $(\alpha+\rho)^2$ gives the third coefficient.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:branch}{\ell}
   {Edge offset difference}{Signed real number}
-  {$\ell=\sigma_i-\sigma_j$ on an oriented adjacent edge.}
-  {The cosine of the edge phase difference is $\sin(s\ell)$.}
-  {sec:branch}
+  {The difference $\ell=\sg_i-\sg_j$ of the splitting coordinates on edge $ij$, oriented along $AB,BC,CW,WA$.}
+  {}
+  {part:stiffness}
 \ReaderSymbol{sec:branch}{k}
   {Block index}{Integer from zero to three}
-  {The four blocks are $AB,BC,CW,WA$ in order.}
-  {$d_k$ is the rotation difference across the selected block.}
-  {sec:branch}
+  {The index $k=0,1,2,3$ of the oriented blocks $AB,BC,CW,WA$, respectively.}
+  {}
+  {part:stiffness}
 \ReaderSymbol{sec:branch}{k_i}
   {Half displacement variation}{Signed scalar}
   {$k_i=\pm\zeta_{\rm corner}/2$ on a half and zero at $W$. The edge difference is $k_{ij}=k_i-k_j$.}
-  {Signs follow the minus and plus labels of the halves.}
-  {sec:branch}
+  {}
+  {part:stiffness}
 \ReaderAlias{sec:branch}{k_i}{k_j,k_{ij}}
 
 % sec:pass
@@ -390,7 +390,7 @@
 \ReaderSymbol{sec:pass}{\rho_*}
   {Limiting mass ratio}{Positive constant}
   {$\rho_*=1+q_*$ is the endpoint value of the mass of $W$ in units of one half.}
-  {The adjacent blocks have limiting weight $2a_*^2\rho_*$.}
+  {}
   {sec:branch}
 \ReaderUse{sec:pass}{sec:branch}{a}
 \ReaderUse{sec:pass}{sec:branch}{r}
@@ -404,23 +404,23 @@
 \ReaderUse{sec:pass}{sec:branch}{I}
 \ReaderSymbol{sec:pass}{\tau}
   {Joint small parameter}{Positive real number}
-  {$\tau=s+t$ controls both soft stiffnesses.}
-  {Allow any relative size of $s>0$ and $t\ge0$ as $\tau\to0$.}
+  {The joint small parameter $\tau=s+t>0$, with $s>0$ and $t\ge0$.}
+  {}
   {sec:pass}
 \ReaderSymbol{sec:pass}{a_x}
   {First soft stiffness}{Positive coefficient}
   {$a_x=A_t t+A_s s$ multiplies $s^2x^2$ in the reduced expansion.}
-  {It is comparable to $\tau$ and sets the scale of $y$.}
+  {}
   {eq:expand}
 \ReaderSymbol{sec:pass}{a_y}
   {Second soft stiffness}{Positive coefficient}
   {$a_y=B_t t+B_s s$ multiplies $s^2y^2$ in the reduced expansion.}
-  {It is comparable to $\tau$ and sets the scale of $x$.}
+  {}
   {eq:expand}
 \ReaderSymbol{sec:pass}{\mathcal E}
   {Expansion error}{Real remainder}
   {The terms left after subtracting the leading quadratic and cubic terms from $L/a_*^2$.}
-  {After scaling by $a_*^2/D$ the error tends to zero with two derivatives on bounded sets.}
+  {}
   {eq:expand}
 \ReaderUse{sec:pass}{sec:barrier}{u}
 \ReaderUse{sec:pass}{sec:barrier}{v}
@@ -428,52 +428,52 @@
 \ReaderSymbol{sec:pass}{X}
   {Trial soft amplitude}{Nonnegative angle}
   {Set $|x|=|y|=X$ to estimate the escape scale. Optimizing the third rotation gains energy of order $X^4/s^2$.}
-  {Balancing that gain against $s^2\tau X^2$ suggests $X$ of order $s^2\sqrt\tau$. The proof then allows all directions.}
+  {}
   {part:lower}
 \ReaderSymbol{sec:pass}{R}
   {Residual breathing}{Vector in $\mathbb R^3$}
   {$R=a_*(r-h(\xi))/\sqrt D$ measures departure from optimal breathing.}
-  {Its limiting energy cost is $\lVert R\rVert^2/2$. The Cayley section sets $R=0$.}
-  {sec:pass}
+  {}
+  {part:lower}
 \ReaderSymbol{sec:pass}{F}
   {Limiting potential}{Real polynomial}
   {$F=u^2+v^2+w^2+2uvw+\lVert R\rVert^2/2$.}
-  {The energy increment divided by $D$ converges to $F$ in $C^2$ on bounded sets. Its saddles lie at height one.}
-  {sec:pass}
+  {}
+  {part:lower}
 \ReaderSymbol{sec:pass}{p_0}
   {Squared soft radius}{Nonnegative scalar}
   {$p_0=u^2+v^2$ measures distance squared in the two scaled soft coordinates.}
-  {The first contact of a nearly optimal escape with the boundary $p_0=2$ or $Q=2$ approaches one of the four passes on $p_0=2$.}
+  {}
   {part:lower}
 \ReaderSymbol{sec:pass}{Q}
   {Excess over optimal adjustment}{Nonnegative scalar}
   {$Q=(w+uv)^2+\lVert R\rVert^2/2$.}
-  {On $p_0=2$ the least cost requires $Q=0$, forcing $w=-uv$ and $R=0$.}
+  {}
   {part:lower}
 \ReaderSymbol{sec:pass}{o(1)}
   {Vanishing error}{Real quantity tending to zero}
   {The term $o(1)$ tends to zero as $s+t\to0$. In $(1+o(1))D$ it represents a relative error in the peak energy.}
-  {Such paths must approach the set of four passes in scaled coordinates. The closest pass can vary along the sequence.}
+  {}
   {part:contact}
 \ReaderSymbol{sec:pass}{\lambda}
   {Diagonal escape parameter}{Nonnegative real number}
-  {Follow $u=v=\lambda$, $w=-\lambda^2$, $R=0$.}
-  {The limiting cost $2\lambda^2-\lambda^4$ peaks at $\lambda=1$.}
+  {The nonnegative parameter on the path $u=v=\lambda$, $w=-\lambda^2$, $R=0$.}
+  {}
   {part:path}
 \ReaderSymbol{sec:pass}{\lambda_0}
   {Matching point}{Large fixed number}
-  {The proof first follows the diagonal to $\lambda_0$ on a bounded set.}
-  {A separate estimate controls the continuation up to $\tau^{-1/2}$.}
+  {A large fixed positive value of $\lambda$ at which the bounded-set path estimate gives way to the estimate uniform up to $\tau^{-1/2}$.}
+  {}
   {part:path}
 \ReaderSymbol{sec:pass}{\delta}
   {Outer matching radius}{Small fixed positive number}
-  {Dilate in the escape direction to $\lVert\xi\rVert=\delta$ before turning toward the final ray.}
-  {Choose $\delta$ small first and then take $\tau$ small.}
+  {The small fixed positive radius $\lVert\xi\rVert=\delta$ at which the escape direction is turned toward the final ray. Choose it before taking $\tau$ small.}
+  {}
   {part:path}
 \ReaderSymbol{sec:pass}{\theta}
   {Angle on the outer ray}{Scalar in radians}
-  {Set $x=y=\theta$ and $z=-\theta$ with $r=0$.}
-  {From $\delta/\sqrt3$ to $\pi/2$ the path stays below the initial energy. The corner centres meet at the endpoint.}
+  {The angle on the final ray $x=y=\theta$, $z=-\theta$, $r=0$, with $\delta/\sqrt3\le\theta\le\pi/2$.}
+  {}
   {part:continuation}
 
 % sec:cayley
@@ -484,19 +484,19 @@
 \ReaderUse{sec:cayley}{sec:branch}{z}
 \ReaderSymbol{sec:cayley}{x_1}
   {O’Keeffe’s rotation coordinates}{Three angles in the unsplit square}
-  {The change of coordinates is $x_1=-x$, $x_2=z$, $x_3=-y$.}
-  {The directed differences in the cited product formula use the opposite orientation to the differences here.}
+  {The rotation coordinates in O’Keeffe’s product formula are $(x_1,x_2,x_3)=(-x,y,-z)$ in the convention used here.}
+  {}
   {part:sign}
 \ReaderAlias{sec:cayley}{x_1}{x_2,x_3}
 \ReaderSymbol{sec:cayley}{\sigma}
   {Spread of the four differences}{Nonnegative standard deviation}
   {The four differences have mean zero, so $\sigma^2=\tfrac14\sum d_k^2=x^2+y^2+z^2$.}
-  {The skewness requires $\sigma>0$. The spread vanishes only when all four differences vanish.}
+  {}
   {part:sign}
 \ReaderSymbol{sec:cayley}{G_4}
   {Skewness of four differences}{Dimensionless third moment}
-  {Divide the average cube by the cube of the standard deviation. For physical differences this gives $G_4(d)=6xyz/\sigma^3$.}
-  {At a limiting pass the rescaled skewness is $-2/\sqrt3$. At the corresponding physical saddles $G_4(d)$ tends to zero from below.}
+  {The mean cube of four centred differences divided by the cube of their positive standard deviation. For physical differences this is $G_4(d)=6xyz/\sigma^3$ when $\sigma>0$.}
+  {}
   {part:sign}
 \ReaderUse{sec:cayley}{sec:pass}{\tau}
 \ReaderUse{sec:cayley}{sec:barrier}{u}
@@ -507,35 +507,35 @@
 \ReaderSymbol{sec:cayley}{\widetilde d}
   {Rescaled differences}{Four real coordinates}
   {$\widetilde d=(u+v+w,u-v-w,-u-v+w,-u+v-w)$ uses scaled rotations.}
-  {Each limiting saddle gives a permutation of $(-3,1,1,1)$. The Segre calculation abbreviates $\widetilde d$ to $d$.}
+  {}
   {part:passes}
 \ReaderAlias{sec:cayley}{\widetilde d}{\widetilde{d}}
 \ReaderSymbol{sec:cayley}{p}
   {Squared rotation radius}{Nonnegative scalar}
   {$p=u^2+v^2+w^2$ includes all three scaled rotations. It is the variance of the four rescaled differences.}
-  {Every path from the origin to negative limiting energy crosses $p=3$. Only the four passes attain cost one on that sphere.}
+  {}
   {part:passes}
 \ReaderSymbol{sec:cayley}{\lambda}
   {Radial scale through a pass}{Nonnegative scalar}
-  {Multiply a saddle triple by $\lambda$ and keep $R=0$. The limiting cost is $3\lambda^2-2\lambda^3$.}
-  {The maximum occurs at $\lambda=1$. Here the three coordinates grow linearly, unlike the curved path in the barrier proof.}
+  {The nonnegative radial scale multiplying one of the limiting saddle triples with $R=0$. The potential on this ray is $3\lambda^2-2\lambda^3$.}
+  {}
   {part:passes}
 % Uniform bounds use separate constants in the two sections.
 \ReaderSymbol{sec:branch}{c}
   {Breathing lower bound}{Uniform positive constant}
-  {The excess over the minimizing energy at fixed $\xi$ is at least $c\lVert r-h(\xi)\rVert^2$.}
-  {This bound holds throughout a fixed small chart for sufficiently small $s,t$.}
+  {A positive constant uniform in the small parameters and displacements in the fixed chart. The excess over the minimizing energy at fixed $\xi$ is at least $c\lVert r-h(\xi)\rVert^2$.}
+  {}
   {sec:branch}
 \ReaderSymbol{sec:pass}{c}
   {Remainder bound}{Uniform positive constant}
-  {This multiplier bounds the absolute error $\lvert\mathcal E\rvert$ in the reduced expansion.}
-  {It is independent of the small parameters and rotations in a fixed neighbourhood.}
+  {A positive constant, uniform in $s,t,\xi$ in a fixed neighbourhood, multiplying the bound for the absolute remainder in the expansion of $L/a_*^2$.}
+  {}
   {eq:expand}
 \ReaderSymbol{sec:pass}{C^2}
   {Convergence with two derivatives}{Regularity class}
   {The scaled energy, its gradient and its Hessian converge uniformly on each bounded set of scaled coordinates.}
-  {This controls the local critical points near the nondegenerate limiting saddles.}
-  {sec:pass}
+  {}
+  {part:lower}
 \ReaderUse{sec:cayley}{sec:pass}{C^2}
 
 % sec:skewness. The unsplit orbit uses physical angles. The general
@@ -543,117 +543,117 @@
 \ReaderSymbol{sec:skewness}{m}
   {Network size parameter}{Positive integer}
   {The unsplit example has $8m$ oscillators in four residue classes, each containing $2m$ oscillators.}
-  {Within each class the phases agree throughout the orbit. The eight-oscillator example has $m=1$.}
+  {}
   {part:orbit}
 \ReaderSymbol{sec:skewness}{g}
   {Neighbours per adjacent class}{Positive integer}
   {Each oscillator has $g=2m$ neighbours in each of the two adjacent classes.}
-  {This factor sets the speed of the orbit in the time units of the cited oscillator equations.}
+  {}
   {part:orbit}
 \ReaderSymbol{sec:skewness}{D_4}
   {Cyclic difference operator}{Four by four real matrix}
   {Each row subtracts the next corner displacement from the current one, wrapping from the fourth back to the first.}
-  {The product $D_4D_4^\top$ has eigenvalues $2,2,4$ on the three rotation directions and annihilates the constant vector.}
+  {}
   {part:orbit}
 \ReaderSymbol{sec:skewness}{d}
   {Changes in successive differences}{Four angles summing to zero}
   {Applying $D_4$ to the corner displacements gives $d=(x+y+z,x-y-z,-x-y+z,-x+y-z)$.}
-  {The cosine acts entry by entry in $\dot d=gD_4D_4^\top\cos d$. A dot denotes a time derivative.}
+  {}
   {part:orbit}
 \ReaderAlias{sec:skewness}{d}{\dot d}
 \ReaderSymbol{sec:skewness}{x}
   {First rotation on the orbit}{Angle in radians}
   {The first rotation has sign pattern $(1,1,-1,-1)$ in the four differences. Its rate is $\dot x=-2g\cos x\sin y\sin z$.}
-  {Along the chosen orbit $x=y=b$.}
+  {}
   {part:orbit}
 \ReaderAlias{sec:skewness}{x}{\dot x}
 \ReaderSymbol{sec:skewness}{y}
   {Second rotation on the orbit}{Angle in radians}
   {The second rotation has sign pattern $(1,-1,-1,1)$. Its rate is $\dot y=-2g\sin x\cos y\sin z$.}
-  {Equal initial values of $x,y$ remain equal because the two rates agree there.}
+  {}
   {part:orbit}
 \ReaderAlias{sec:skewness}{y}{\dot y}
 \ReaderSymbol{sec:skewness}{z}
   {Third rotation on the orbit}{Angle in radians}
   {The third rotation has sign pattern $(1,-1,1,-1)$. Its rate is $\dot z=-4g\sin x\sin y\cos z$.}
-  {The branch $z=-\arccos(\cos^2 b)$ leaves the square with $z/b\to-\sqrt2$. Extremal negative skewness would require $z/b=-1$.}
+  {}
   {part:orbit}
 \ReaderAlias{sec:skewness}{z}{\dot z}
 \ReaderSymbol{sec:skewness}{b}
   {Common angle on the orbit}{Angle between zero and a quarter turn}
-  {Set $x=y=b$ and take the negative branch of $\cos z=\cos^2 b$. The oscillator equations preserve this relation.}
-  {As $b$ increases from zero toward $\pi/2$, the corner phases approach synchrony.}
+  {The common angle $x=y=b$ along the orbit $z=-\arccos(\cos^2 b)$ for $0<b<\pi/2$.}
+  {}
   {part:orbit}
 \ReaderSymbol{sec:skewness}{\dot b}
   {Speed along the orbit}{Positive angular velocity}
   {The equations give $\dot b=2g\cos b\sin^2 b\sqrt{1+\cos^2 b}$.}
-  {Near departure $\dot b$ is asymptotic to $2\sqrt2\,g b^2$. Integrating its reciprocal gives the inverse-displacement time scale.}
+  {}
   {part:orbit}
 \ReaderSymbol{sec:skewness}{b_0}
   {Departure angle}{Small positive angle}
-  {The timing starts at $b=b_0$ on the chosen orbit.}
-  {As $b_0\to0$ the time to any fixed $b_1\in(0,\pi/2)$ is $1/(2\sqrt2\,g b_0)+O(1)$.}
+  {The initial angle on the orbit, with $0<b_0<b_1$ and $b_0\to0$ in the travel-time estimate.}
+  {}
   {part:orbit}
 \ReaderSymbol{sec:skewness}{b_1}
   {Arrival angle}{Fixed angle between zero and a quarter turn}
-  {The timing stops when the common angle first reaches $b_1$.}
-  {Keep $b_1$ fixed while the starting angle tends to zero. Synchrony itself is at the limiting angle $\pi/2$.}
+  {The fixed target angle $b_1\in(0,\pi/2)$ in the travel-time estimate.}
+  {}
   {part:orbit}
 
 \ReaderSymbol{sec:skewness}{E}
   {Network energy}{Real function of the vertex phases}
-  {Each edge $e$ joining vertices $i,j$ contributes $-k_e\cos(\phi_j-\phi_i)$ at the equilibrium.}
-  {The first variation vanishes there. The quadratic and cubic terms measure the local cost and asymmetry of a perturbation.}
+  {The cosine energy of the weighted network. At a phase configuration $\theta$ it is the sum of $-k_e\cos(\theta_j-\theta_i)$ over edges $e$ joining $i$ and $j$, counted once.}
+  {}
   {part:general}
 \ReaderSymbol{sec:skewness}{\phi}
   {Equilibrium phases}{One angle per vertex}
   {At $\phi$ the incident interactions balance at each vertex. Write $\phi_i$ for the phase at vertex $i$.}
-  {The expansion applies to any equilibrium of a positively weighted cosine network. Stability is not assumed.}
+  {}
   {part:general}
 \ReaderAlias{sec:skewness}{\phi}{\phi_i,\phi_j}
 \ReaderSymbol{sec:skewness}{e}
   {Oriented edge}{Ordered pair of neighbouring vertices}
-  {Choose the direction $i\to j$ so that $\sin(\phi_j-\phi_i)\ge0$. Each edge enters the sums once.}
-  {Either direction works when the sine vanishes. Such an edge contributes no cubic term.}
+  {An edge oriented $i\to j$ so that $\sin(\phi_j-\phi_i)\ge0$, with either orientation allowed when the sine vanishes. Each edge enters the sums once.}
+  {}
   {part:general}
 \ReaderSymbol{sec:skewness}{k_e}
   {Edge weight}{Positive coupling strength}
   {The edge $e$ has coupling $k_e>0$. Its quadratic coefficient is $k_e\cos(\phi_j-\phi_i)/2$.}
-  {On the rigid square the adjacent phases differ by a quarter turn, so the cosine vanishes.}
+  {}
   {part:general}
 \ReaderSymbol{sec:skewness}{f_e}
   {Equilibrium flow}{Nonnegative edge weight}
-  {Orient the edge so that $f_e=k_e\sin(\phi_j-\phi_i)\ge0$. Equilibrium balances the incoming and outgoing flows.}
-  {If $\sum_e f_e>0$, dividing by that sum gives probability weights under which the edge changes have mean zero.}
+  {The nonnegative equilibrium flow $f_e=k_e\sin(\phi_j-\phi_i)$ on the oriented edge $e$. When total flow is positive, $f_e/\sum_e f_e$ gives the probability weight of that edge.}
+  {}
   {part:general}
 \ReaderSymbol{sec:skewness}{\eta}
   {Phase perturbation}{One small real displacement per vertex}
   {The perturbed phase at vertex $i$ is $\phi_i+\eta_i$.}
-  {Adding the same displacement at every vertex leaves the edge changes and energy unchanged.}
+  {}
   {part:general}
 \ReaderAlias{sec:skewness}{\eta}{\eta_i,\eta_j}
 \ReaderSymbol{sec:skewness}{d_e}
   {Oriented edge change}{Signed angle in radians}
   {For $i\to j$ define $d_e=\eta_i-\eta_j$. Balance gives $\sum_e f_e d_e=0$.}
-  {The cubic energy term is $\tfrac16\sum_e f_e d_e^3$. With positive total flow it equals the weighted third central moment times $\sum_e f_e/6$.}
+  {}
   {part:general}
 
 % On the eight-cycle the same letter now collects all eight edge changes.
 \ReaderSymbol{part:general}{d}
   {Eight-cycle perturbation}{Vector of eight oriented edge changes}
   {Set $d=\varepsilon v$ on the cycle with unit edge weights and a quarter turn between neighbours.}
-  {The entries sum to zero, so one can recover a phase perturbation by accumulating the successive differences around the cycle.}
+  {}
   {part:general}
 \ReaderSymbol{sec:skewness}{v}
   {Eight-cycle direction}{Vector of eight integers}
   {$v=(-9,-5,-1,7,8,0,0,0)$. Its entries and their cubes each sum to zero.}
-  {The fifth powers sum to $-12600$. The first nonzero energy term along $d=\varepsilon v$ is $105\varepsilon^5$.}
+  {}
   {part:general}
 \ReaderAlias{sec:skewness}{v}{v_i}
 \ReaderSymbol{sec:skewness}{\varepsilon}
   {Signed perturbation amplitude}{Small real parameter}
   {On the eight-cycle each oriented edge change equals $\varepsilon v_i$.}
-  {For small negative $\varepsilon$ the energy decreases even though both the quadratic and cubic terms vanish.}
+  {}
   {part:general}
 
 % sec:appendix. Here d abbreviates the rescaled differences throughout.
@@ -664,32 +664,39 @@
 \ReaderAlias{sec:appendix}{\widetilde d}{d,d_0,d_1,d_2,d_3,d_k}
 \ReaderSymbol{sec:appendix}{h_0}
   {Homogenizing coordinate}{Real projective coordinate}
-  {The cubic equation uses $h_0^3-h_0(u^2+v^2+w^2)-2uvw$.}
-  {Set $h_0=1$ and $R=0$ to recover $1-F$.}
+  {The homogenizing projective coordinate for the cubic $h_0^3-h_0(u^2+v^2+w^2)-2uvw=0$. Its chart $h_0=1$ recovers the critical surface with $R=0$.}
+  {}
   {sec:appendix}
 \ReaderSymbol{sec:appendix}{Y}
   {Segre coordinates}{Six homogeneous coordinates}
-  {Subtract each of the four rescaled differences from $-h_0$. Append two copies of $2h_0$.}
-  {At each pass with $h_0=1$, the $-3$ in $d_k$ gives a positive sign in slot $k+1$ of $Y/2$. The other positive signs occupy slots five and six.}
+  {The Segre coordinates $Y_i=-h_0-d_{i-1}$ for $1\le i\le4$ and $Y_5=Y_6=2h_0$, where $d=\widetilde d$ denotes the rescaled differences.}
+  {}
   {sec:appendix}
 \ReaderAlias{sec:appendix}{Y}{Y_i,Y_5,Y_6}
 \ReaderSymbol{sec:appendix}{J_4}
   {All-ones matrix}{Four by four real matrix}
-  {Every entry is one. Each row $Y/2$ describes one oscillator across six binary states. The four rows have squared length six and pairwise inner product two, giving Gram matrix $4I_4+2J_4$.}
-  {On vectors whose entries sum to zero, $J_4$ acts as zero. On constant vectors it acts by multiplication by four.}
+  {The four-by-four matrix with every entry equal to one, on the four switched rows that agree in columns five and six.}
+  {}
   {part:conference}
 \ReaderSymbol{sec:appendix}{I_4}
   {Identity on the agreement block}{Four by four real matrix}
-  {The four coordinates index the oscillators whose switched rows agree in columns five and six.}
-  {Subtracting $I_4$ from $J_4$ removes self-couplings and leaves every off-diagonal entry equal to one.}
+  {The four-by-four identity matrix on the agreement block of the switched coupling.}
+  {}
   {part:conference}
 \ReaderSymbol{sec:appendix}{I_{10}}
   {Identity on the full network}{Ten by ten real matrix}
-  {The switched conference coupling squares to $9I_{10}$.}
-  {Restricting the diagonal block of this square to the four agreeing rows gives $9I_4$.}
+  {The ten-by-ten identity matrix on the full conference network.}
+  {}
   {part:conference}
 \ReaderSymbol{sec:appendix}{M}
   {Coupling across the partition}{Four by six real matrix}
   {Its rows index the four agreeing oscillators and its columns the remaining six. The opposite block is $M^\top$.}
-  {Since $MM^\top=8I_4-2J_4$, the normalized product $MM^\top/9$ acts by $8/9$ on the three-dimensional space perpendicular to the constant vector.}
+  {}
   {part:conference}
+
+\ReaderSymbol{sec:pass}{\asymp}
+  {Comparable in size}{Asymptotic relation}
+  {The positive quantities are bounded above and below by constant multiples of one another uniformly as $\tau=s+t\to0$ with $s>0$ and $t\ge0$.}
+  {}
+  {part:path}
+\ReaderUse{sec:cayley}{sec:pass}{\asymp}

@@ -1,0 +1,65 @@
+{
+  "slug": "the-energy-barrier-to-synchrony-in-a-split-square-of-kuramoto-oscillators",
+  "titles": [
+    "Splitting three corners and thinning links give a stable state",
+    "Adjusting the third rotation lowers the energy",
+    "The diagonal attains the lower bound for escape",
+    "The four limiting saddles are nodes of the Cayley cubic",
+    "The escape path continues to synchrony at the same leading cost"
+  ],
+  "plates": {
+    "1": {
+      "A": ["sec:branch", "A"],
+      "s": ["sec:branch", "s"],
+      "t": ["sec:branch", "t"],
+      "q_*": ["sec:branch", "q_*"],
+      "q": ["sec:branch", "q"]
+    },
+    "2": {
+      "d_0": ["sec:branch", "d_0"],
+      "d_1": ["sec:branch", "d_1"],
+      "d_2": ["sec:branch", "d_2"],
+      "d_3": ["sec:branch", "d_3"],
+      "d_i": ["sec:branch", "d_k"],
+      "x": ["sec:branch", "x"],
+      "y": ["sec:branch", "y"],
+      "z": ["sec:branch", "z"],
+      "u": ["sec:pass", "u"],
+      "v": ["sec:pass", "v"],
+      "w": ["sec:pass", "w"],
+      "s": ["sec:branch", "s"],
+      "t": ["sec:branch", "t"]
+    },
+    "3": {
+      "u": ["sec:pass", "u"],
+      "v": ["sec:pass", "v"],
+      "w": ["sec:pass", "w"],
+      "\\lambda": ["sec:pass", "\\lambda"]
+    },
+    "4": {
+      "u": ["sec:appendix", "u"],
+      "v": ["sec:appendix", "v"],
+      "w": ["sec:appendix", "w"],
+      "d": ["sec:appendix", "d"],
+      "d_0": ["sec:appendix", "d_0"],
+      "d_3": ["sec:appendix", "d_3"],
+      "Y": ["sec:appendix", "Y"],
+      "Y_i": ["sec:appendix", "Y_i"],
+      "Y_5": ["sec:appendix", "Y_5"],
+      "Y_6": ["sec:appendix", "Y_6"]
+    },
+    "5": {
+      "s": ["sec:branch", "s"],
+      "t": ["sec:branch", "t"],
+      "\\theta": ["sec:pass", "\\theta"],
+      "d": ["sec:pass", "d"],
+      "W": ["sec:branch", "W"],
+      "A": ["sec:branch", "A"],
+      "B": ["sec:branch", "B"],
+      "C": ["sec:branch", "C"],
+      "x": ["sec:pass", "x"],
+      "y": ["sec:pass", "y"],
+      "z": ["sec:pass", "z"]
+    }
+  }
+}
